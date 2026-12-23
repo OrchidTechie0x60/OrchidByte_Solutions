@@ -166,7 +166,10 @@ To maintain absolute credibility, the OrchidByte Solutions public portfolio is r
 │ 3. DonSet VTU & Bills    │ LIVE PRODUCTION       │ donset.com.ng       │
 │    Payment               │ (Wallet-Based VTU)    │                     │
 ├──────────────────────────┼───────────────────────┼─────────────────────┤
-│ 4. Custom Systems &      │ CLIENT CONTRACTS      │ Request Discovery   │
+│ 4. DocEase Private PDF   │ LIVE PRODUCTION       │ docease-zeta.       │
+│    Toolkit               │ (8 In-Browser Tools)  │ vercel.app          │
+├──────────────────────────┼───────────────────────┼─────────────────────┤
+│ 5. Custom Systems &      │ CLIENT CONTRACTS      │ Request Discovery   │
 │    Architecture On-Demand│ (Architecture & QA)   │ Discovery Session   │
 └──────────────────────────┴───────────────────────┴─────────────────────┘
 ```
@@ -176,6 +179,7 @@ To maintain absolute credibility, the OrchidByte Solutions public portfolio is r
 * **Action Completed**: Featured Fimrash Logistics Services as the active flagship pilot project.
 * **Action Completed (Dec 2026)**: Fimrash Logistics promoted from pilot MVP to live production with public link.
 * **Action Completed (Dec 2026)**: Added DonSet (VTU & bills payment, built on the AwoofPay codebase) as a live production project.
+* **Action Completed (Dec 2026)**: Added DocEase (private in-browser PDF toolkit) to the public portfolio as a live production project.
 
 ---
 *Authored by Antigravity Engineering for OrchidByte Solutions & General Services (CAC BN: 9343571).*
