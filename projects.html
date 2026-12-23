@@ -1,24 +1,45 @@
 <!DOCTYPE html>
-<html lang="en" data-theme="dark">
+<html lang="en" class="no-js" data-theme="light">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0" />
-  <title>Engineering Portfolio &amp; Projects — OrchidByte Solutions</title>
-  <meta name="description" content="Explore OrchidByte Solutions' flagship software projects: SchoolSync, Fimrash Logistics, DonSet, and DocEase engineered for Nigerian institutions." />
-  
-  <!-- Favicons & App Icons -->
-  <link rel="icon" type="image/svg+xml" href="assets/brand/favicon.svg" />
-  <link rel="icon" type="image/png" sizes="32x32" href="assets/brand/favicon-32x32.png" />
-  <link rel="icon" type="image/png" sizes="16x16" href="assets/brand/favicon-16x16.png" />
-  <link rel="apple-touch-icon" sizes="180x180" href="assets/brand/apple-touch-icon.png" />
-  <link rel="shortcut icon" href="favicon.ico" />
-  <link rel="manifest" href="site.webmanifest" />
-  <meta name="theme-color" content="#060b13" media="(prefers-color-scheme: dark)" />
-  <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)" />
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>The work | OrchidByte Solutions</title>
+  <meta name="description" content="Four live apps built by OrchidByte Solutions in Kano: SchoolSync for schools, Fimrash Logistics for deliveries, DonSet for payments and DocEase for private PDF tools.">
+  <link rel="canonical" href="https://www.orchidbyte.com.ng/projects.html">
+  <script>
+    (function (d) {
+      d.classList.remove('no-js');
+      d.classList.add('js');
+      var t = 'light';
+      try {
+        var s = localStorage.getItem('ob_theme_v2');
+        t = s === 'dark' || s === 'light' ? s : (window.matchMedia && matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+      } catch (e) {}
+      d.setAttribute('data-theme', t);
+    })(document.documentElement);
+  </script>
+  <link rel="preload" href="assets/fonts/bigshoulders-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/archivo-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="assets/css/main.css">
 
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link rel="stylesheet" href="assets/css/main.css" />
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="OrchidByte Solutions">
+  <meta property="og:title" content="The work: four live apps from OrchidByte Solutions">
+  <meta property="og:description" content="SchoolSync, Fimrash Logistics, DonSet and DocEase. Open each one and try the real thing.">
+  <meta property="og:url" content="https://www.orchidbyte.com.ng/projects.html">
+  <meta property="og:image" content="https://www.orchidbyte.com.ng/assets/brand/og-card.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="OrchidByte Solutions: software for schools and businesses, built in Kano.">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <link rel="icon" href="favicon.ico" sizes="32x32">
+  <link rel="icon" type="image/svg+xml" href="assets/brand/favicon.svg">
+  <link rel="apple-touch-icon" href="assets/brand/apple-touch-icon.png">
+  <link rel="manifest" href="site.webmanifest">
+  <meta name="theme-color" content="#f2f2ef" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#0e0e0e" media="(prefers-color-scheme: dark)">
+
   <!-- Vercel Web Analytics and Speed Insights (served by Vercel at /_vercel/) -->
   <script>
     window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };
@@ -28,601 +49,294 @@
   <script defer src="/_vercel/speed-insights/script.js"></script>
 </head>
 <body>
+<a class="skip-link" href="#main">Skip to content</a>
 
-<!-- Floating WhatsApp Quick-Connect (FAB on mobile, Pill on desktop) -->
-<a href="https://wa.me/2348156661246?text=Hello%20OrchidByte%20Solutions%2C%20I%20saw%20your%20projects%20portfolio%20and%20would%20like%20to%20discuss%20a%20similar%20system" 
-   class="whatsapp-float" 
-   target="_blank" 
-   rel="noopener noreferrer" 
-   aria-label="Direct WhatsApp Consultation with Senior Engineer">
-  <svg width="22" height="22" fill="currentColor" viewBox="0 0 24 24">
-    <path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.48 8.414-.003 6.557-5.338 11.892-11.893 11.892-1.99-.001-3.951-.5-5.688-1.448l-6.305 1.654zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884-.001 2.225.651 3.891 1.746 5.634l-.999 3.648 3.742-.981zm11.387-5.464c-.074-.124-.272-.198-.57-.347-.297-.149-1.758-.868-2.031-.967-.272-.099-.47-.149-.669.149-.198.297-.768.967-.941 1.165-.173.198-.347.223-.644.074-.297-.149-1.255-.462-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.521.151-.172.2-.296.3-.495.099-.198.05-.372-.025-.521-.075-.148-.669-1.611-.916-2.206-.242-.579-.487-.501-.669-.51l-.57-.01c-.198 0-.52.074-.792.372s-1.04 1.016-1.04 2.479 1.065 2.876 1.213 3.074c.149.198 2.095 3.2 5.076 4.487.709.306 1.263.489 1.694.626.712.226 1.36.194 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.695.248-1.29.173-1.414z"/>
-  </svg>
-  <span>Direct WhatsApp</span>
-</a>
+<svg class="sprite" aria-hidden="true" focusable="false">
+  <symbol id="logo" viewBox="0 0 48 48">
+    <g fill="currentColor">
+      <rect x="15.5" y="5" width="3" height="5"/><rect x="22.5" y="1" width="3" height="9"/><rect x="29.5" y="5" width="3" height="5"/>
+      <rect x="15.5" y="38" width="3" height="5"/><rect x="22.5" y="38" width="3" height="9"/><rect x="29.5" y="38" width="3" height="5"/>
+      <rect x="5" y="15.5" width="5" height="3"/><rect x="1" y="22.5" width="9" height="3"/><rect x="5" y="29.5" width="5" height="3"/>
+      <rect x="38" y="15.5" width="5" height="3"/><rect x="38" y="22.5" width="9" height="3"/><rect x="38" y="29.5" width="5" height="3"/>
+      <rect x="9" y="9" width="30" height="30" rx="2"/>
+    </g>
+    <rect x="15" y="15" width="18" height="18" rx="1" style="fill:var(--logo-die,#fff)"/>
+    <circle cx="12.6" cy="12.6" r="1.5" style="fill:var(--logo-die,#fff)"/>
+    <circle cx="24" cy="24" r="4.6" fill="#ff5a00"/>
+  </symbol>
+  <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M3.5 12h16M13.5 5.5 20 12l-6.5 6.5"/></symbol>
+  <symbol id="i-ext" viewBox="0 0 24 24"><path d="M7 17 17 7M8.5 7H17v8.5"/></symbol>
+  <symbol id="i-menu" viewBox="0 0 24 24"><path d="M3 6.5h18M3 12h18M3 17.5h18"/></symbol>
+  <symbol id="i-close" viewBox="0 0 24 24"><path d="m5.5 5.5 13 13M18.5 5.5l-13 13"/></symbol>
+  <symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 4v16M4 12h16"/></symbol>
+  <symbol id="i-copy" viewBox="0 0 24 24"><path d="M8.5 8.5h11v11h-11z"/><path d="M15.5 4.5h-11v11"/></symbol>
+  <symbol id="i-check" viewBox="0 0 24 24"><path d="m4.5 12.5 5 5 10-11"/></symbol>
+  <symbol id="i-alert" viewBox="0 0 24 24"><path d="M12 3.5 2.5 20h19z"/><path d="M12 10v4.5M12 16.8v.4"/></symbol>
+  <symbol id="i-mail" viewBox="0 0 24 24"><path d="M3 5.5h18v13H3z"/><path d="m3.5 6.5 8.5 6.5 8.5-6.5"/></symbol>
+  <symbol id="i-phone" viewBox="0 0 24 24"><path d="M5 3.5h3.5l2 5-2.5 1.6a10.5 10.5 0 0 0 5.9 5.9l1.6-2.5 5 2V19a1.5 1.5 0 0 1-1.5 1.5A16.5 16.5 0 0 1 3.5 5 1.5 1.5 0 0 1 5 3.5z"/></symbol>
+  <symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 21s-6.5-6-6.5-11a6.5 6.5 0 0 1 13 0c0 5-6.5 11-6.5 11z"/><circle cx="12" cy="10" r="2.3"/></symbol>
+  <symbol id="i-wa" viewBox="0 0 24 24"><path style="fill:currentColor;stroke:none" d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.48 8.414-.003 6.557-5.338 11.892-11.893 11.892-1.99-.001-3.951-.5-5.688-1.448l-6.305 1.654zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884-.001 2.225.651 3.891 1.746 5.634l-.999 3.648 3.742-.981zm11.387-5.464c-.074-.124-.272-.198-.57-.347-.297-.149-1.758-.868-2.031-.967-.272-.099-.47-.149-.669.149-.198.297-.768.967-.941 1.165-.173.198-.347.223-.644.074-.297-.149-1.255-.462-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.521.151-.172.2-.296.3-.495.099-.198.05-.372-.025-.521-.075-.148-.669-1.611-.916-2.206-.242-.579-.487-.501-.669-.51l-.57-.01c-.198 0-.52.074-.792.372s-1.04 1.016-1.04 2.479 1.065 2.876 1.213 3.074c.149.198 2.095 3.2 5.076 4.487.709.306 1.263.489 1.694.626.712.226 1.36.194 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.695.248-1.29.173-1.414z"/></symbol>
+</svg>
 
-<!-- Navbar -->
-<nav id="navbar">
-  <div class="container flex items-center justify-between">
-    <a href="index.html" class="navbar-logo" aria-label="OrchidByte Solutions Home">
-      <svg viewBox="0 0 320 60" fill="none" xmlns="http://www.w3.org/2000/svg">
-        <g transform="translate(30, 30) scale(0.42)">
-          <circle cx="0" cy="0" r="58" fill="none" stroke="currentColor" stroke-width="1.2" stroke-dasharray="3 3.5" opacity="0.35"/>
-          <line x1="0" y1="-24" x2="0" y2="-45" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/>
-          <line x1="0" y1="24" x2="0" y2="45" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/>
-          <line x1="-24" y1="0" x2="-45" y2="0" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/>
-          <line x1="24" y1="0" x2="45" y2="0" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/>
-          <circle cx="0" cy="-58" r="4.2" fill="#38bdf8"/>
-          <circle cx="0" cy="58" r="4.2" fill="#38bdf8"/>
-          <rect x="-24" y="-24" width="48" height="48" rx="7" fill="var(--bg-surface)" stroke="currentColor" stroke-width="2.2"/>
-          <circle cx="0" cy="0" r="5.5" fill="#38bdf8"/>
-        </g>
-        <text x="68" y="28" font-family="'Plus Jakarta Sans', system-ui, sans-serif" font-size="22" font-weight="800" fill="currentColor">OrchidByte</text>
-        <text x="69" y="44" font-family="'Plus Jakarta Sans', system-ui, sans-serif" font-size="7.2" font-weight="700" letter-spacing="2.2" fill="var(--brand-accent-text)">SOLUTIONS &amp; GENERAL SERVICES</text>
-      </svg>
+<header class="site-header">
+  <div class="wrap bar">
+    <a class="brand" href="index.html" aria-label="OrchidByte Solutions, home">
+      <svg viewBox="0 0 48 48" aria-hidden="true" focusable="false"><use href="#logo"/></svg>
+      <span class="brand-word">OrchidByte</span>
     </a>
-
-    <!-- Desktop Navigation -->
-    <div class="hidden md:flex items-center gap-8">
-      <a href="index.html#about" class="nav-link">About</a>
-      <a href="index.html#services" class="nav-link">Services</a>
-      <a href="projects.html" class="nav-link active">Projects</a>
-      <a href="index.html#faqs" class="nav-link">FAQs</a>
-      <a href="index.html#contact" class="nav-link">Contact</a>
-      
-      <button id="theme-toggle" class="btn-theme-toggle" aria-label="Toggle theme">
-        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/></svg>
+    <nav class="nav" aria-label="Main">
+      <a href="projects.html" aria-current="page"><span class="q">Work</span></a>
+      <a href="index.html#services"><span class="q">Services</span></a>
+      <a href="index.html#process"><span class="q">How it works</span></a>
+      <a href="index.html#faq"><span class="q">Questions</span></a>
+    </nav>
+    <div class="header-actions">
+      <button class="theme-toggle" type="button" data-theme-toggle aria-pressed="false">
+        <span>Dark<span class="visually-hidden"> mode</span></span>
+        <span class="state q" aria-hidden="true">OFF</span>
       </button>
-
-      <a href="index.html#contact" class="btn-primary" style="padding:0.6rem 1.35rem;font-size:0.8rem;">Request a Proposal</a>
-    </div>
-
-    <!-- Mobile Controls -->
-    <div class="flex items-center gap-2 md:hidden">
-      <button id="theme-toggle-mobile" class="btn-theme-toggle" aria-label="Toggle theme">
-        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/></svg>
-      </button>
-      <button id="menu-toggle" class="btn-icon" aria-label="Open Navigation Menu">
-        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+      <a class="btn btn-primary btn-sm header-cta" href="index.html#request">Send request <svg class="i" aria-hidden="true" focusable="false"><use href="#i-arrow"/></svg></a>
+      <button class="menu-btn" type="button" data-menu-open aria-expanded="false" aria-controls="drawer">
+        <svg class="i" aria-hidden="true" focusable="false"><use href="#i-menu"/></svg> Menu
       </button>
     </div>
-  </div>
-</nav>
-
-<!-- Mobile Navigation Drawer -->
-<div id="mobile-menu" aria-label="Mobile Navigation Drawer">
-  <div>
-    <div class="mobile-menu-header">
-      <div style="font-weight:800;font-size:1.15rem;color:var(--text-primary);display:flex;align-items:center;gap:0.5rem;">
-        <span style="color:var(--brand-cyan);">●</span> OrchidByte Solutions
-      </div>
-      <button id="menu-close" class="btn-icon" aria-label="Close menu">
-        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="4" y1="4" x2="20" y2="20"/><line x1="20" y1="4" x2="4" y2="20"/></svg>
-      </button>
-    </div>
-
-    <div class="mobile-menu-links">
-      <a href="index.html" class="nav-link"><span>Home</span> <span>→</span></a>
-      <a href="index.html#about" class="nav-link"><span>About Company</span> <span>→</span></a>
-      <a href="index.html#services" class="nav-link"><span>Services</span> <span>→</span></a>
-      <a href="projects.html" class="nav-link active"><span>Projects Portfolio</span> <span>→</span></a>
-      <a href="index.html#contact" class="nav-link"><span>Contact Us</span> <span>→</span></a>
-    </div>
-  </div>
-
-  <div class="mobile-menu-footer">
-    <a href="index.html#contact" class="btn-primary" style="width:100%;">Request a Proposal</a>
-    <a href="https://wa.me/2348156661246" class="btn-outline" style="width:100%;" target="_blank" rel="noopener noreferrer">Chat on WhatsApp</a>
-    <div style="text-align:center;padding-top:0.5rem;">
-      <span class="badge-cac" style="font-size:0.72rem;">CAC Nigeria BN: 9343571</span>
-    </div>
-  </div>
-</div>
-
-<!-- Header / Hero Section -->
-<header class="page-header">
-  <div class="hero-grid"></div>
-  <div class="container relative z-10">
-    <span class="section-eyebrow reveal">Systems Portfolio</span>
-    <h1 class="hero-title reveal reveal-delay-1" style="font-size:clamp(2rem, 5.5vw, 4rem);margin-bottom:0.75rem;">
-      Engineered for Nigeria's <br/><span class="gradient-text">Critical Operations</span>
-    </h1>
-    <div class="section-divider reveal reveal-delay-1"></div>
-    <p class="reveal reveal-delay-2" style="font-size:1rem;line-height:1.75;max-width:620px;">
-      Explore our production-grade systems powering schools, commercial SMEs, government ministries, and enterprise network backbones.
-    </p>
   </div>
 </header>
 
-<!-- Projects Gallery Section -->
-<section class="section-py">
-  <div class="container">
-    
-    <!-- Touch-Friendly Filter Tabs -->
-    <div class="filter-tabs reveal">
-      <button class="filter-tab active" data-filter="all">All Systems</button>
-      <button class="filter-tab" data-filter="edtech">Education (Live)</button>
-      <button class="filter-tab" data-filter="logistics">Logistics &amp; Dispatch (Live)</button>
-      <button class="filter-tab" data-filter="fintech">Fintech &amp; VTU (Live)</button>
-      <button class="filter-tab" data-filter="documents">Document Tools (Live)</button>
-      <button class="filter-tab" data-filter="custom">Custom Systems</button>
+<div class="drawer" id="drawer" role="dialog" aria-modal="true" aria-label="Menu" inert>
+  <div class="drawer-top">
+    <a class="brand" href="index.html" aria-label="OrchidByte Solutions, home">
+      <svg viewBox="0 0 48 48" aria-hidden="true" focusable="false"><use href="#logo"/></svg>
+      <span class="brand-word">OrchidByte</span>
+    </a>
+    <button class="drawer-close" type="button" data-menu-close>
+      <svg class="i" aria-hidden="true" focusable="false"><use href="#i-close"/></svg> Close
+    </button>
+  </div>
+  <nav class="drawer-links" aria-label="Menu">
+    <a href="projects.html"><span class="q">Work</span><svg class="i" aria-hidden="true" focusable="false"><use href="#i-arrow"/></svg></a>
+    <a href="index.html#services"><span class="q">Services</span><svg class="i" aria-hidden="true" focusable="false"><use href="#i-arrow"/></svg></a>
+    <a href="index.html#process"><span class="q">How it works</span><svg class="i" aria-hidden="true" focusable="false"><use href="#i-arrow"/></svg></a>
+    <a href="index.html#faq"><span class="q">Questions</span><svg class="i" aria-hidden="true" focusable="false"><use href="#i-arrow"/></svg></a>
+  </nav>
+  <div class="drawer-foot">
+    <a class="btn btn-primary" href="index.html#request">Send a project request <svg class="i" aria-hidden="true" focusable="false"><use href="#i-arrow"/></svg></a>
+    <a class="btn btn-ghost" href="https://wa.me/2348156661246?text=Hello%20OrchidByte%2C%20I%20would%20like%20to%20discuss%20a%20project." target="_blank" rel="noopener">Chat on WhatsApp <svg class="i" aria-hidden="true" focusable="false"><use href="#i-wa"/></svg></a>
+    <button class="drawer-theme" type="button" data-theme-toggle aria-pressed="false">
+      <span>Dark mode</span>
+      <span class="state q" aria-hidden="true">OFF</span>
+    </button>
+    <p class="drawer-meta mono">CAC BN 9343571 / Kano, Nigeria</p>
+  </div>
+</div>
+
+<main id="main">
+
+  <section class="page-head" aria-labelledby="page-title">
+    <div class="wrap page-head-grid">
+      <div>
+        <h1 id="page-title"><span class="q q-hang">The work.</span></h1>
+        <p class="lead">Four apps we designed and built, all live today, plus room for yours. Filter by the problem each one solves, then open the real thing and try it.</p>
+      </div>
+      <dl class="spec rivets"><div><dt>Live apps</dt><dd>4</dd></div><div><dt>Built in</dt><dd>Kano, Nigeria</dd></div><div><dt>Registered</dt><dd>CAC BN 9343571</dd></div></dl>
     </div>
+  </section>
 
-    <!-- Projects Grid -->
-    <div class="grid md:grid-cols-2 gap-6 md:gap-8" id="projects-grid">
-
-      <!-- PROJECT 1: SchoolSync (Featured Live Production) -->
-      <div class="project-card featured reveal" data-category="edtech">
-        <div class="project-visual">
-          <svg viewBox="0 0 420 240" fill="none" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:380px;height:auto;">
-            <rect x="20" y="20" width="380" height="200" rx="8" fill="#091424" stroke="#1d4ed8" stroke-width="1.2"/>
-            <rect x="20" y="20" width="380" height="32" rx="8" fill="#0e1f38"/>
-            <circle cx="36" cy="36" r="4" fill="#38bdf8"/>
-            <rect x="48" y="32" width="110" height="8" rx="2" fill="#38bdf8" opacity="0.6"/>
-            <!-- Live Instance Indicator -->
-            <rect x="260" y="28" width="125" height="16" rx="8" fill="rgba(16, 185, 129, 0.2)" stroke="#10b981" stroke-width="0.8"/>
-            <circle cx="272" cy="36" r="3" fill="#10b981"/>
-            <text x="282" y="39" font-family="'JetBrains Mono', monospace" font-size="7.5" font-weight="700" fill="#10b981">LIVE INSTANCE</text>
-
-            <!-- Stat cards inside dashboard -->
-            <rect x="40" y="65" width="105" height="48" rx="4" fill="#132746" stroke="#38bdf8" stroke-width="0.5"/>
-            <text x="92" y="86" text-anchor="middle" font-family="'Plus Jakarta Sans'" font-size="16" font-weight="800" fill="#38bdf8">3,200+</text>
-            <text x="92" y="100" text-anchor="middle" font-family="'JetBrains Mono'" font-size="7" fill="#94a3b8">ACTIVE STUDENTS</text>
-
-            <rect x="155" y="65" width="105" height="48" rx="4" fill="#132746" stroke="#38bdf8" stroke-width="0.5"/>
-            <text x="207" y="86" text-anchor="middle" font-family="'Plus Jakarta Sans'" font-size="16" font-weight="800" fill="#10b981">96.4%</text>
-            <text x="207" y="100" text-anchor="middle" font-family="'JetBrains Mono'" font-size="7" fill="#94a3b8">ATTENDANCE LOGGED</text>
-
-            <rect x="270" y="65" width="115" height="48" rx="4" fill="#132746" stroke="#38bdf8" stroke-width="0.5"/>
-            <text x="327" y="86" text-anchor="middle" font-family="'Plus Jakarta Sans'" font-size="15" font-weight="800" fill="#38bdf8">₦14.2M</text>
-            <text x="327" y="100" text-anchor="middle" font-family="'JetBrains Mono'" font-size="7" fill="#94a3b8">FEES RECONCILED</text>
-
-            <!-- Chart representation -->
-            <rect x="40" y="125" width="345" height="75" rx="4" fill="#0d1c32"/>
-            <line x1="60" y1="180" x2="365" y2="180" stroke="#1d4ed8" stroke-width="1"/>
-            <rect x="75" y="150" width="22" height="30" rx="2" fill="#2563eb"/>
-            <rect x="115" y="140" width="22" height="40" rx="2" fill="#38bdf8"/>
-            <rect x="155" y="135" width="22" height="45" rx="2" fill="#2563eb"/>
-            <rect x="195" y="145" width="22" height="35" rx="2" fill="#38bdf8"/>
-            <rect x="235" y="130" width="22" height="50" rx="2" fill="#10b981"/>
-            <rect x="275" y="138" width="22" height="42" rx="2" fill="#38bdf8"/>
-            <rect x="315" y="142" width="22" height="38" rx="2" fill="#2563eb"/>
-          </svg>
-        </div>
-        <div class="project-body">
-          <div class="flex items-center gap-2" style="margin-bottom:0.75rem;">
-            <span class="badge">EdTech · Nigerian Private Schools</span>
-            <span class="badge-cac" style="font-size:0.68rem;padding:0.2rem 0.6rem;">Live Production Flagship</span>
-          </div>
-          <h2 class="project-title">SchoolSync Management Platform</h2>
-          <p style="font-size:0.9rem;line-height:1.75;margin-bottom:1rem;">
-            A unified operations and academic portal engineered for Nigerian private primary and secondary schools. Solves the terminal grading bottleneck with automated broadsheets, handles parent SMS grade notifications via Termii, and automates tuition fee schedules and reconciliation with an offline-capable PWA architecture.
-          </p>
-
-          <!-- Interactive Live Demo & Credentials Container -->
-          <div style="margin:1.25rem 0;padding:1rem 1.15rem;background:var(--bg-card);border:1px solid var(--border-subtle);border-radius:var(--radius-sm);">
-            <div style="display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:0.75rem;margin-bottom:0.75rem;">
-              <span style="font-size:0.82rem;font-weight:700;color:var(--brand-cyan);display:flex;align-items:center;gap:0.45rem;">
-                <span class="status-dot"></span> Verified Live Deployment
-              </span>
-              <a href="https://schoolsync.orchidbyte-solutions.com.ng" target="_blank" rel="noopener noreferrer" class="btn-primary" style="padding:0.45rem 1rem;font-size:0.78rem;">
-                Launch Live App ↗
-              </a>
-            </div>
-            <div style="font-size:0.75rem;color:var(--text-muted);display:flex;flex-wrap:wrap;gap:1.25rem;font-family:'JetBrains Mono', monospace;line-height:1.6;">
-              <div><span>Demo Email:</span> <strong style="color:var(--text-primary);letter-spacing:0.02em;">demo.admin@school.com</strong></div>
-              <div><span>Demo Password:</span> <strong style="color:var(--text-primary);letter-spacing:0.02em;">demo.admin@school.com</strong></div>
-            </div>
-          </div>
-
-          <div class="project-stack">
-            <span class="stack-pill">React</span>
-            <span class="stack-pill">Node.js</span>
-            <span class="stack-pill">PostgreSQL</span>
-            <span class="stack-pill">Flutterwave API</span>
-            <span class="stack-pill">Termii SMS API</span>
-            <span class="stack-pill">PWA Offline Shell</span>
-          </div>
-          <div class="project-metrics">
-            <div>
-              <div class="metric-val">12</div>
-              <div class="metric-lbl">Schools Live</div>
-            </div>
-            <div>
-              <div class="metric-val">3,200+</div>
-              <div class="metric-lbl">Active Students</div>
-            </div>
-            <div>
-              <div class="metric-val">65%</div>
-              <div class="metric-lbl">Admin Hours Saved</div>
-            </div>
-          </div>
-        </div>
-      </div>
-
-      <!-- PROJECT 2: Fimrash Logistics Services Platform -->
-      <div class="project-card reveal" data-category="logistics">
-        <div class="project-visual">
-          <svg viewBox="0 0 300 180" fill="none" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:270px;height:auto;">
-            <!-- Background Map Base -->
-            <rect x="15" y="15" width="270" height="150" rx="8" fill="#071220" stroke="#1e3a5f" stroke-width="1"/>
-            
-            <!-- Grid Lines representing Kano Metropolis streets -->
-            <line x1="15" y1="50" x2="285" y2="50" stroke="#132744" stroke-width="1"/>
-            <line x1="15" y1="95" x2="285" y2="95" stroke="#132744" stroke-width="1"/>
-            <line x1="15" y1="135" x2="285" y2="135" stroke="#132744" stroke-width="1"/>
-            <line x1="80" y1="15" x2="80" y2="165" stroke="#132744" stroke-width="1"/>
-            <line x1="160" y1="15" x2="160" y2="165" stroke="#132744" stroke-width="1"/>
-            <line x1="225" y1="15" x2="225" y2="165" stroke="#132744" stroke-width="1"/>
-
-            <!-- Route Trace: Kwari -> Nassarawa GRA -->
-            <path d="M55 125 L120 125 L120 75 L235 75" stroke="#38bdf8" stroke-width="2.5" stroke-linecap="round" stroke-dasharray="4 4"/>
-            
-            <!-- Pickup Point: Kantin Kwari -->
-            <circle cx="55" cy="125" r="7" fill="#2563eb" stroke="#38bdf8" stroke-width="2"/>
-            <text x="55" y="145" text-anchor="middle" font-family="'JetBrains Mono'" font-size="6.5" font-weight="700" fill="#38bdf8">KWARI HUB</text>
-
-            <!-- Destination Point: Nassarawa GRA -->
-            <circle cx="235" cy="75" r="7" fill="#10b981" stroke="#ffffff" stroke-width="2"/>
-            <text x="235" y="63" text-anchor="middle" font-family="'JetBrains Mono'" font-size="6.5" font-weight="700" fill="#10b981">NASSARAWA GRA</text>
-
-            <!-- Floating OTP Handshake Card -->
-            <rect x="85" y="32" width="130" height="52" rx="5" fill="#0d1f36" stroke="#38bdf8" stroke-width="1" filter="drop-shadow(0 4px 10px rgba(0,0,0,0.5))"/>
-            <circle cx="98" cy="45" r="3" fill="#10b981"/>
-            <text x="106" y="47" font-family="'JetBrains Mono'" font-size="6.5" font-weight="700" fill="#94a3b8">VERIFIED HANDSHAKE</text>
-            <rect x="95" y="55" width="110" height="20" rx="3" fill="#081424"/>
-            <text x="150" y="69" text-anchor="middle" font-family="'JetBrains Mono'" font-size="10" font-weight="800" fill="#38bdf8" letter-spacing="3">OTP: 7214</text>
-
-            <!-- Bottom COD Balance Banner -->
-            <rect x="25" y="128" width="250" height="26" rx="4" fill="#091728" stroke="#1d4ed8" stroke-width="0.8"/>
-            <text x="35" y="145" font-family="'Plus Jakarta Sans'" font-size="8" font-weight="700" fill="#f8fafc">COD Settlement:</text>
-            <text x="115" y="145" font-family="'JetBrains Mono'" font-size="8.5" font-weight="800" fill="#10b981">₦18,500 Collected</text>
-            <rect x="215" y="133" width="50" height="16" rx="3" fill="#2563eb"/>
-            <text x="240" y="144" text-anchor="middle" font-family="'JetBrains Mono'" font-size="6.5" font-weight="700" fill="#ffffff">REMITTED</text>
-          </svg>
-        </div>
-        <div class="project-body">
-          <div class="flex items-center gap-2" style="margin-bottom:0.75rem;">
-            <span class="badge">Logistics · Kano Metropolis</span>
-            <span class="badge-cac" style="font-size:0.68rem;padding:0.2rem 0.6rem;">Live Production</span>
-          </div>
-          <h2 class="project-title">Fimrash Logistics Services Platform</h2>
-          <p style="font-size:0.9rem;line-height:1.75;margin-bottom:1rem;">
-            A same-day motorcycle courier platform for Kano metropolis. Customers pick two landmarks, see a flat fare and book in a minute; riders and station staff get dedicated mobile screens. A server-generated 4-digit handover code that only the recipient holds stops delivery disputes, and a per-delivery cash ledger reconciles every naira of Cash-on-Delivery before vendor payouts.
-          </p>
-
-          <!-- Live Deployment Container -->
-          <div style="margin:1.25rem 0;padding:1rem 1.15rem;background:var(--bg-card);border:1px solid var(--border-subtle);border-radius:var(--radius-sm);">
-            <div style="display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:0.75rem;margin-bottom:0.6rem;">
-              <span style="font-size:0.82rem;font-weight:700;color:var(--brand-cyan);display:flex;align-items:center;gap:0.45rem;">
-                <span class="status-dot"></span> Verified Live Deployment
-              </span>
-              <a href="https://fimrash-logistics.vercel.app" target="_blank" rel="noopener noreferrer" class="btn-primary" style="padding:0.45rem 1rem;font-size:0.78rem;">
-                Launch Live App ↗
-              </a>
-            </div>
-            <div style="font-size:0.8rem;line-height:1.6;color:var(--text-secondary);">
-              Built for and operated by <strong>Fimrash Logistics Services</strong>, Kano. Covers Kantin Kwari, Singer, Farm Centre, Zoo Road, Sabon Gari and the residential GRAs, with shareable <span style="font-family:'JetBrains Mono',monospace;">/track/FMR-KN-…</span> links for WhatsApp and SMS.
-            </div>
-          </div>
-
-          <div class="project-stack">
-            <span class="stack-pill">React 19 + Vite</span>
-            <span class="stack-pill">PHP 8.1 REST API</span>
-            <span class="stack-pill">MySQL (InnoDB)</span>
-            <span class="stack-pill">Termii SMS &amp; WhatsApp</span>
-            <span class="stack-pill">Landmark Routing Engine</span>
-            <span class="stack-pill">Vercel + cPanel</span>
-          </div>
-          <div class="project-metrics">
-            <div>
-              <div class="metric-val">Kano</div>
-              <div class="metric-lbl">Metropolis</div>
-            </div>
-            <div>
-              <div class="metric-val">4-Digit</div>
-              <div class="metric-lbl">Anti-Theft OTP</div>
-            </div>
-            <div>
-              <div class="metric-val">Same-Day</div>
-              <div class="metric-lbl">Delivery &amp; COD</div>
-            </div>
-          </div>
-        </div>
-      </div>
-
-      <!-- PROJECT 3: DonSet VTU & Bills Payment Platform -->
-      <div class="project-card reveal" data-category="fintech">
-        <div class="project-visual">
-          <svg viewBox="0 0 300 180" fill="none" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:270px;height:auto;">
-            <!-- Phone frame -->
-            <rect x="95" y="12" width="110" height="156" rx="14" fill="#071220" stroke="#1e3a5f" stroke-width="1.2"/>
-            <rect x="130" y="18" width="40" height="5" rx="2.5" fill="#132744"/>
-            <!-- Wallet balance card -->
-            <rect x="105" y="30" width="90" height="38" rx="6" fill="#0d1f36" stroke="#38bdf8" stroke-width="0.8"/>
-            <text x="113" y="44" font-family="'JetBrains Mono'" font-size="6" fill="#94a3b8">WALLET BALANCE</text>
-            <text x="113" y="60" font-family="'Plus Jakarta Sans'" font-size="12" font-weight="800" fill="#f8fafc">₦12,450</text>
-            <!-- Service tiles -->
-            <rect x="105" y="76" width="27" height="24" rx="4" fill="#112542" stroke="#2563eb" stroke-width="0.6"/>
-            <text x="118.5" y="91" text-anchor="middle" font-family="'JetBrains Mono'" font-size="5.5" font-weight="700" fill="#38bdf8">DATA</text>
-            <rect x="136.5" y="76" width="27" height="24" rx="4" fill="#112542" stroke="#2563eb" stroke-width="0.6"/>
-            <text x="150" y="91" text-anchor="middle" font-family="'JetBrains Mono'" font-size="5.5" font-weight="700" fill="#38bdf8">AIRTIME</text>
-            <rect x="168" y="76" width="27" height="24" rx="4" fill="#112542" stroke="#2563eb" stroke-width="0.6"/>
-            <text x="181.5" y="91" text-anchor="middle" font-family="'JetBrains Mono'" font-size="5.5" font-weight="700" fill="#38bdf8">TV</text>
-            <rect x="105" y="104" width="27" height="24" rx="4" fill="#112542" stroke="#2563eb" stroke-width="0.6"/>
-            <text x="118.5" y="119" text-anchor="middle" font-family="'JetBrains Mono'" font-size="5.5" font-weight="700" fill="#38bdf8">POWER</text>
-            <rect x="136.5" y="104" width="27" height="24" rx="4" fill="#112542" stroke="#2563eb" stroke-width="0.6"/>
-            <text x="150" y="119" text-anchor="middle" font-family="'JetBrains Mono'" font-size="5.5" font-weight="700" fill="#38bdf8">EXAM</text>
-            <rect x="168" y="104" width="27" height="24" rx="4" fill="#112542" stroke="#2563eb" stroke-width="0.6"/>
-            <text x="181.5" y="119" text-anchor="middle" font-family="'JetBrains Mono'" font-size="5.5" font-weight="700" fill="#38bdf8">NIN</text>
-            <!-- Confirmation toast -->
-            <rect x="105" y="136" width="90" height="22" rx="5" fill="rgba(16, 185, 129, 0.15)" stroke="#10b981" stroke-width="0.8"/>
-            <circle cx="115" cy="147" r="3" fill="#10b981"/>
-            <text x="122" y="149.5" font-family="'JetBrains Mono'" font-size="6" font-weight="700" fill="#10b981">1GB DATA · DELIVERED</text>
-            <!-- Side callouts -->
-            <rect x="12" y="52" width="72" height="30" rx="5" fill="#0d1f36" stroke="#1d4ed8" stroke-width="0.8"/>
-            <text x="48" y="65" text-anchor="middle" font-family="'JetBrains Mono'" font-size="6" fill="#94a3b8">FUND BY</text>
-            <text x="48" y="75" text-anchor="middle" font-family="'JetBrains Mono'" font-size="6.5" font-weight="700" fill="#38bdf8">BANK TRANSFER</text>
-            <rect x="216" y="98" width="72" height="30" rx="5" fill="#0d1f36" stroke="#10b981" stroke-width="0.8"/>
-            <text x="252" y="111" text-anchor="middle" font-family="'JetBrains Mono'" font-size="6" fill="#94a3b8">FAILED?</text>
-            <text x="252" y="121" text-anchor="middle" font-family="'JetBrains Mono'" font-size="6.5" font-weight="700" fill="#10b981">AUTO-REFUND</text>
-          </svg>
-        </div>
-        <div class="project-body">
-          <div class="flex items-center gap-2" style="margin-bottom:0.75rem;">
-            <span class="badge">Fintech · VTU &amp; Bills Payment</span>
-            <span class="badge-cac" style="font-size:0.68rem;padding:0.2rem 0.6rem;">Live Production</span>
-          </div>
-          <h2 class="project-title">DonSet — Top Up &amp; Pay Bills</h2>
-          <p style="font-size:0.9rem;line-height:1.75;margin-bottom:1rem;">
-            A wallet-based VTU and bills-payment platform: airtime, data, cable TV, electricity tokens and exam PINs from one balance. Customers fund once by bank transfer, and every purchase is either confirmed or automatically refunded. Admins sign in through the same login and get a role-gated Admin Console on the same domain, with no separate back-office app to secure.
-          </p>
-
-          <!-- Live Deployment Container -->
-          <div style="margin:1.25rem 0;padding:1rem 1.15rem;background:var(--bg-card);border:1px solid var(--border-subtle);border-radius:var(--radius-sm);">
-            <div style="display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:0.75rem;">
-              <span style="font-size:0.82rem;font-weight:700;color:var(--brand-cyan);display:flex;align-items:center;gap:0.45rem;">
-                <span class="status-dot"></span> Verified Live Deployment
-              </span>
-              <a href="https://donset.com.ng" target="_blank" rel="noopener noreferrer" class="btn-primary" style="padding:0.45rem 1rem;font-size:0.78rem;">
-                Launch Live App ↗
-              </a>
-            </div>
-          </div>
-
-          <div class="project-stack">
-            <span class="stack-pill">React 18 + TypeScript</span>
-            <span class="stack-pill">Vite + Tailwind</span>
-            <span class="stack-pill">PHP 8.1 API (JWT)</span>
-            <span class="stack-pill">MySQL</span>
-            <span class="stack-pill">VTU Provider APIs</span>
-            <span class="stack-pill">Role-Gated Admin</span>
-          </div>
-          <div class="project-metrics">
-            <div>
-              <div class="metric-val">5+</div>
-              <div class="metric-lbl">Bill Categories</div>
-            </div>
-            <div>
-              <div class="metric-val">1 Wallet</div>
-              <div class="metric-lbl">Bank-Transfer Funded</div>
-            </div>
-            <div>
-              <div class="metric-val">Auto</div>
-              <div class="metric-lbl">Failed-Txn Refunds</div>
-            </div>
-          </div>
-        </div>
-      </div>
-
-      <!-- PROJECT 4: DocEase Private Browser-Based PDF Toolkit -->
-      <div class="project-card reveal" data-category="documents">
-        <div class="project-visual">
-          <svg viewBox="0 0 300 180" fill="none" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:270px;height:auto;">
-            <!-- Browser frame -->
-            <rect x="15" y="15" width="270" height="150" rx="8" fill="#071220" stroke="#1e3a5f" stroke-width="1"/>
-            <rect x="15" y="15" width="270" height="24" rx="8" fill="#0d1f38"/>
-            <circle cx="29" cy="27" r="3" fill="#ef4444"/>
-            <circle cx="40" cy="27" r="3" fill="#f59e0b"/>
-            <circle cx="51" cy="27" r="3" fill="#10b981"/>
-            <rect x="185" y="20" width="92" height="14" rx="7" fill="rgba(16, 185, 129, 0.15)" stroke="#10b981" stroke-width="0.7"/>
-            <text x="231" y="30" text-anchor="middle" font-family="'JetBrains Mono'" font-size="6" font-weight="700" fill="#10b981">NO UPLOAD · LOCAL</text>
-            <!-- Two PDFs merging -->
-            <rect x="35" y="55" width="44" height="56" rx="4" fill="#112542" stroke="#2563eb" stroke-width="0.8"/>
-            <text x="57" y="87" text-anchor="middle" font-family="'JetBrains Mono'" font-size="8" font-weight="800" fill="#38bdf8">PDF</text>
-            <rect x="45" y="65" width="44" height="56" rx="4" fill="#132746" stroke="#38bdf8" stroke-width="0.8"/>
-            <text x="67" y="97" text-anchor="middle" font-family="'JetBrains Mono'" font-size="8" font-weight="800" fill="#38bdf8">PDF</text>
-            <path d="M100 93 L128 93" stroke="#38bdf8" stroke-width="2" stroke-linecap="round" stroke-dasharray="4 3"/>
-            <path d="M124 88 L130 93 L124 98" stroke="#38bdf8" stroke-width="2" stroke-linecap="round" fill="none"/>
-            <rect x="138" y="62" width="50" height="62" rx="4" fill="#0d1f36" stroke="#10b981" stroke-width="1"/>
-            <text x="163" y="90" text-anchor="middle" font-family="'JetBrains Mono'" font-size="7" font-weight="800" fill="#10b981">MERGED</text>
-            <text x="163" y="102" text-anchor="middle" font-family="'JetBrains Mono'" font-size="6" fill="#94a3b8">1 / 12</text>
-            <!-- Tool list -->
-            <rect x="204" y="52" width="68" height="14" rx="3" fill="#112542"/>
-            <text x="210" y="62" font-family="'JetBrains Mono'" font-size="6" fill="#38bdf8">MERGE · SPLIT</text>
-            <rect x="204" y="70" width="68" height="14" rx="3" fill="#112542"/>
-            <text x="210" y="80" font-family="'JetBrains Mono'" font-size="6" fill="#38bdf8">OPTIMIZE</text>
-            <rect x="204" y="88" width="68" height="14" rx="3" fill="#112542"/>
-            <text x="210" y="98" font-family="'JetBrains Mono'" font-size="6" fill="#38bdf8">JPG ⇄ PDF</text>
-            <rect x="204" y="106" width="68" height="14" rx="3" fill="#112542"/>
-            <text x="210" y="116" font-family="'JetBrains Mono'" font-size="6" fill="#38bdf8">WATERMARK</text>
-            <!-- Footer -->
-            <rect x="25" y="136" width="250" height="20" rx="4" fill="#091728" stroke="#1d4ed8" stroke-width="0.8"/>
-            <text x="35" y="149" font-family="'Plus Jakarta Sans'" font-size="7.5" font-weight="700" fill="#f8fafc">Files never leave the device</text>
-            <text x="265" y="149" text-anchor="end" font-family="'JetBrains Mono'" font-size="7" font-weight="800" fill="#10b981">NO BACKEND</text>
-          </svg>
-        </div>
-        <div class="project-body">
-          <div class="flex items-center gap-2" style="margin-bottom:0.75rem;">
-            <span class="badge">Productivity · Document Tools</span>
-            <span class="badge-cac" style="font-size:0.68rem;padding:0.2rem 0.6rem;">Live Production</span>
-          </div>
-          <h2 class="project-title">DocEase — Private PDF Toolkit</h2>
-          <p style="font-size:0.9rem;line-height:1.75;margin-bottom:1rem;">
-            A private, browser-based PDF workspace with eight everyday tools: merge, split, optimize, organize (reorder, rotate, remove pages), images to PDF (JPG, PNG, WebP), PDF to images as a single ZIP, watermark and page numbers. All processing happens in the user's own browser, so documents are never uploaded and the app is served as a static site with no backend.
-          </p>
-
-          <!-- Live Deployment Container -->
-          <div style="margin:1.25rem 0;padding:1rem 1.15rem;background:var(--bg-card);border:1px solid var(--border-subtle);border-radius:var(--radius-sm);">
-            <div style="display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:0.75rem;">
-              <span style="font-size:0.82rem;font-weight:700;color:var(--brand-cyan);display:flex;align-items:center;gap:0.45rem;">
-                <span class="status-dot"></span> Verified Live Deployment
-              </span>
-              <a href="https://docease-zeta.vercel.app" target="_blank" rel="noopener noreferrer" class="btn-primary" style="padding:0.45rem 1rem;font-size:0.78rem;">
-                Launch Live App ↗
-              </a>
-            </div>
-          </div>
-
-          <div class="project-stack">
-            <span class="stack-pill">React 19 + TypeScript</span>
-            <span class="stack-pill">Vite</span>
-            <span class="stack-pill">pdf-lib</span>
-            <span class="stack-pill">PDF.js</span>
-            <span class="stack-pill">fflate (ZIP)</span>
-            <span class="stack-pill">Vercel</span>
-          </div>
-          <div class="project-metrics">
-            <div>
-              <div class="metric-val">8</div>
-              <div class="metric-lbl">PDF Tools</div>
-            </div>
-            <div>
-              <div class="metric-val">0</div>
-              <div class="metric-lbl">Files Uploaded</div>
-            </div>
-            <div>
-              <div class="metric-val">Static</div>
-              <div class="metric-lbl">No Backend</div>
-            </div>
-          </div>
-        </div>
-      </div>
-
-      <!-- PROJECT 5: Custom Enterprise Systems & Advisory -->
-      <div class="project-card reveal reveal-delay-1" data-category="custom">
-        <div class="project-visual">
-          <svg viewBox="0 0 300 180" fill="none" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:270px;height:auto;">
-            <rect x="20" y="20" width="260" height="140" rx="8" fill="#091424" stroke="#1e3a5f" stroke-width="1"/>
-            <rect x="20" y="20" width="260" height="28" rx="8" fill="#0d1f38"/>
-            <circle cx="34" cy="34" r="3.5" fill="#ef4444"/>
-            <circle cx="46" cy="34" r="3.5" fill="#f59e0b"/>
-            <circle cx="58" cy="34" r="3.5" fill="#10b981"/>
-            <text x="80" y="37" font-family="'JetBrains Mono'" font-size="7.5" fill="#38bdf8">ORCHIDBYTE // BESPOKE ARCHITECTURE</text>
-            
-            <rect x="35" y="60" width="105" height="42" rx="4" fill="#112542" stroke="#2563eb" stroke-width="0.8"/>
-            <text x="45" y="78" font-family="'Plus Jakarta Sans'" font-size="8.5" font-weight="700" fill="#f8fafc">Database Core</text>
-            <text x="45" y="92" font-family="'JetBrains Mono'" font-size="6.5" fill="#94a3b8">ACID Compliant · SQL</text>
-
-            <rect x="160" y="60" width="105" height="42" rx="4" fill="#112542" stroke="#10b981" stroke-width="0.8"/>
-            <text x="170" y="78" font-family="'Plus Jakarta Sans'" font-size="8.5" font-weight="700" fill="#f8fafc">QA Test Suites</text>
-            <text x="170" y="92" font-family="'JetBrains Mono'" font-size="6.5" fill="#10b981">Automated · 100% Pass</text>
-
-            <rect x="35" y="112" width="230" height="32" rx="4" fill="#0e1e36" stroke="#38bdf8" stroke-width="0.8"/>
-            <text x="50" y="132" font-family="'Plus Jakarta Sans'" font-size="8.5" font-weight="700" fill="#38bdf8">Need a Custom Commercial Platform?</text>
-          </svg>
-        </div>
-        <div class="project-body">
-          <div class="flex items-center gap-2" style="margin-bottom:0.75rem;">
-            <span class="badge">Enterprise Advisory</span>
-            <span class="badge-cac" style="font-size:0.68rem;padding:0.2rem 0.6rem;">Engineering on Demand</span>
-          </div>
-          <h2 class="project-title">Bespoke Software &amp; QA Engineering</h2>
-          <p style="font-size:0.9rem;line-height:1.75;margin-bottom:1rem;">
-            Have proprietary software requirements, high-volume transactional databases, or need rigorous Quality Assurance testing before product launch? OrchidByte Solutions delivers hardened, documented software engineering tailored to Nigerian infrastructure constraints.
-          </p>
-          <div class="project-stack">
-            <span class="stack-pill">Enterprise Databases</span>
-            <span class="stack-pill">Automated QA Suites</span>
-            <span class="stack-pill">API Integrations</span>
-            <span class="stack-pill">CAC BN: 9343571</span>
-          </div>
-          <div style="margin-top:1.5rem;">
-            <a href="index.html#contact" class="btn-primary" style="padding:0.6rem 1.25rem;font-size:0.82rem;">
-              Request Architecture Consultation →
-            </a>
-          </div>
-        </div>
-      </div>
-
+  <div class="filters-bar">
+    <div class="wrap filters" role="group" aria-label="Filter projects by type">
+      <button class="filter" type="button" data-filter="all" aria-pressed="true"><span class="q">All</span></button>
+      <button class="filter" type="button" data-filter="schools" aria-pressed="false"><span class="q">Schools</span></button>
+      <button class="filter" type="button" data-filter="delivery" aria-pressed="false"><span class="q">Delivery</span></button>
+      <button class="filter" type="button" data-filter="payments" aria-pressed="false"><span class="q">Payments</span></button>
+      <button class="filter" type="button" data-filter="documents" aria-pressed="false"><span class="q">Documents</span></button>
+      <button class="filter" type="button" data-filter="custom" aria-pressed="false"><span class="q">Custom</span></button>
     </div>
   </div>
-</section>
+  <p class="visually-hidden" aria-live="polite" data-filter-status></p>
 
-<!-- Call to Action Banner -->
-<section class="section-py">
-  <div class="container">
-    <div class="service-card reveal" style="padding:2.5rem 1.5rem;background:var(--bg-elevated);border-color:var(--border-hover);text-align:center;">
-      <span class="section-eyebrow">Build With Us</span>
-      <h2 style="font-size:clamp(1.75rem, 4vw, 2.75rem);margin-bottom:0.75rem;">Ready to Architect Your Next Solution?</h2>
-      <p style="max-width:540px;margin:0 auto 1.75rem;font-size:0.95rem;line-height:1.7;">
-        Schedule a discovery session with our lead software architects. We provide full scope analysis, technical roadmaps, and transparent timelines.
-      </p>
-      <div class="flex flex-col md:flex-row justify-center gap-3">
-        <a href="index.html#contact" class="btn-primary">Schedule a Consultation</a>
-        <a href="https://wa.me/2348156661246" class="btn-outline" target="_blank" rel="noopener noreferrer">Chat on WhatsApp</a>
+  <section class="section section-tight" aria-label="Projects">
+    <div class="wrap">
+      <div class="work-list">
+
+      <article class="work-row is-active" data-row data-category="schools" id="schoolsync" aria-labelledby="w-schoolsync">
+        <div class="row-copy">
+          <h3 id="w-schoolsync">SchoolSync</h3>
+          <p class="row-lead">School management for Nigerian private schools.</p>
+          <p class="row-body">One place for students, attendance, fees, exams, results and the timetable, with a portal where parents follow their child's progress. Schools collect fees online through Paystack, and the app installs on a phone like a native app.</p>
+          <ul class="feature-list"><li>Students, attendance, exams, results and the timetable</li><li>Fees, with online payment through Paystack</li><li>A parent portal for each child's progress</li><li>Installs on a phone, with an offline shell</li></ul>
+          <dl class="spec rivets"><div><dt>Object</dt><dd>School management</dd></div><div><dt>Stack</dt><dd>React 18 / Laravel 13 / MySQL 8</dd></div><div><dt>Payments</dt><dd>Paystack</dd></div><div><dt>Status</dt><dd>Live</dd></div></dl>
+          <div class="demo mono">
+            <div class="demo-line"><span>Demo email:</span><code>demo.admin@school.com</code><button class="copy-btn" type="button" data-copy="demo.admin@school.com" aria-label="Copy demo email"><svg class="i" aria-hidden="true" focusable="false"><use href="#i-copy"/></svg><span>Copy</span></button></div>
+            <div class="demo-line"><span>Password:</span><code>demo.admin@school.com</code><button class="copy-btn" type="button" data-copy="demo.admin@school.com" aria-label="Copy demo password"><svg class="i" aria-hidden="true" focusable="false"><use href="#i-copy"/></svg><span>Copy</span></button></div>
+          </div>
+          <div class="row-actions">
+            <a class="btn btn-ink" href="https://schoolsync.orchidbyte.com.ng" target="_blank" rel="noopener">Open SchoolSync <svg class="i" aria-hidden="true" focusable="false"><use href="#i-ext"/></svg></a>
+          </div>
+        </div>
+        <figure class="shot" style="--x:.8;--y:.532">
+          <div class="shot-frame">
+            <img src="assets/img/work/schoolsync-signin.jpg" width="390" height="720" loading="lazy" decoding="async" alt="SchoolSync sign-in screen, where the demo login opens a demo school">
+            <span class="pin" aria-hidden="true"></span>
+          </div>
+          <figcaption class="callout">Sign in with the demo login</figcaption>
+          <div class="ziptag" aria-hidden="true"><svg viewBox="0 0 132 60" focusable="false"><path class="ziptag-body" d="M3 19L19 3H126a3 3 0 0 1 3 3v48a3 3 0 0 1-3 3H19L3 41z"/><circle class="ziptag-hole" cx="16" cy="30" r="4.6"/><path class="ziptag-loop" d="M18.5 32.5C14 41 4 50-2 50.5C-7 51-6 45-1.5 41C3 37 8 31 13.5 27.5"/><text class="ziptag-big" x="29" y="25">LIVE</text><text class="ziptag-small" x="29" y="36.5">OB-01 / SCHOOLS</text><path class="ziptag-code" d="M29 41h2v10h-2zM32.5 41h1v10h-1zM35 41h3v10h-3zM39.5 41h1v10h-1zM42.5 41h1.5v10h-1.5zM45 41h2.5v10h-2.5zM49 41h1v10h-1zM51 41h1v10h-1zM54 41h3v10h-3zM58 41h1.5v10h-1.5zM61 41h1v10h-1zM63 41h2v10h-2zM67 41h1v10h-1zM69 41h3v10h-3zM73.5 41h1.5v10h-1.5zM76 41h1v10h-1zM79 41h2.5v10h-2.5zM82.5 41h1v10h-1zM85 41h2v10h-2zM88 41h1v10h-1zM91 41h3v10h-3zM95 41h1.5v10h-1.5zM98 41h1v10h-1zM100 41h2v10h-2zM103.5 41h1v10h-1zM105.5 41h2.5v10h-2.5zM109.5 41h1v10h-1zM112 41h2v10h-2zM115 41h1v10h-1zM117.5 41h3v10h-3z"/></svg></div>
+        </figure>
+      </article>
+
+      <article class="work-row" data-row data-category="delivery" id="fimrash" aria-labelledby="w-fimrash">
+        <div class="row-copy">
+          <h3 id="w-fimrash">Fimrash Logistics</h3>
+          <p class="row-lead">Same-day motorcycle delivery across Kano, booked by landmark.</p>
+          <p class="row-body">Customers pick two landmarks, see a flat fare and book in a minute; riders and station staff get their own mobile screens. A server-generated 4-digit handover code that only the recipient holds stops delivery disputes, and a per-delivery cash ledger reconciles every naira of cash-on-delivery before vendor payouts.</p>
+          <ul class="feature-list"><li>Flat fares between Kano landmarks</li><li>A handover code only the recipient holds</li><li>A cash ledger for every cash-on-delivery</li><li>Screens for riders and station staff</li><li>English and Hausa</li></ul>
+          <dl class="spec rivets"><div><dt>Object</dt><dd>Courier booking</dd></div><div><dt>Client</dt><dd>Fimrash Logistics Services</dd></div><div><dt>Stack</dt><dd>React 19 / PHP 8.1 / MySQL</dd></div><div><dt>Status</dt><dd>Live</dd></div></dl>
+          <p class="row-body">Built for and operated by Fimrash Logistics Services, Kano. Covers Kantin Kwari, Singer, Farm Centre, Zoo Road, Sabon Gari and the residential GRAs, with tracking links that can be shared on WhatsApp and SMS.</p>
+          <div class="row-actions">
+            <a class="btn btn-ink" href="https://fimrash-logistics.vercel.app" target="_blank" rel="noopener">Open Fimrash <svg class="i" aria-hidden="true" focusable="false"><use href="#i-ext"/></svg></a>
+          </div>
+        </div>
+        <figure class="shot" style="--x:.52;--y:.815">
+          <div class="shot-frame">
+            <img src="assets/img/work/fimrash.jpg" width="390" height="720" loading="lazy" decoding="async" alt="Fimrash Logistics booking screen: pick two Kano landmarks and see a flat fare">
+            <span class="pin" aria-hidden="true"></span>
+          </div>
+          <figcaption class="callout">Flat fare between landmarks</figcaption>
+          <div class="ziptag" aria-hidden="true"><svg viewBox="0 0 132 60" focusable="false"><path class="ziptag-body" d="M3 19L19 3H126a3 3 0 0 1 3 3v48a3 3 0 0 1-3 3H19L3 41z"/><circle class="ziptag-hole" cx="16" cy="30" r="4.6"/><path class="ziptag-loop" d="M18.5 32.5C14 41 4 50-2 50.5C-7 51-6 45-1.5 41C3 37 8 31 13.5 27.5"/><text class="ziptag-big" x="29" y="25">LIVE</text><text class="ziptag-small" x="29" y="36.5">OB-02 / DELIVERY</text><path class="ziptag-code" d="M29 41h2v10h-2zM32.5 41h1v10h-1zM35 41h3v10h-3zM39.5 41h1v10h-1zM42.5 41h1.5v10h-1.5zM45 41h2.5v10h-2.5zM49 41h1v10h-1zM51 41h1v10h-1zM54 41h3v10h-3zM58 41h1.5v10h-1.5zM61 41h1v10h-1zM63 41h2v10h-2zM67 41h1v10h-1zM69 41h3v10h-3zM73.5 41h1.5v10h-1.5zM76 41h1v10h-1zM79 41h2.5v10h-2.5zM82.5 41h1v10h-1zM85 41h2v10h-2zM88 41h1v10h-1zM91 41h3v10h-3zM95 41h1.5v10h-1.5zM98 41h1v10h-1zM100 41h2v10h-2zM103.5 41h1v10h-1zM105.5 41h2.5v10h-2.5zM109.5 41h1v10h-1zM112 41h2v10h-2zM115 41h1v10h-1zM117.5 41h3v10h-3z"/></svg></div>
+        </figure>
+      </article>
+
+      <article class="work-row" data-row data-category="payments" id="donset" aria-labelledby="w-donset">
+        <div class="row-copy">
+          <h3 id="w-donset">DonSet</h3>
+          <p class="row-lead">Top up and pay bills from one wallet.</p>
+          <p class="row-body">A wallet-based VTU and bills platform: airtime, data, cable TV, electricity tokens and exam PINs from one balance. Customers fund once by bank transfer, and every purchase is either confirmed or automatically refunded. Admins sign in through the same login and get a role-gated admin console on the same domain.</p>
+          <ul class="feature-list"><li>Airtime, data, cable TV, electricity and exam PINs</li><li>One wallet, funded by bank transfer</li><li>Every purchase confirmed or refunded automatically</li><li>A role-gated admin console behind the same login</li></ul>
+          <dl class="spec rivets"><div><dt>Object</dt><dd>VTU and bills</dd></div><div><dt>Stack</dt><dd>React 18 / TypeScript / PHP 8.1 / MySQL</dd></div><div><dt>Status</dt><dd>Live</dd></div></dl>
+          <div class="row-actions">
+            <a class="btn btn-ink" href="https://donset.com.ng" target="_blank" rel="noopener">Open DonSet <svg class="i" aria-hidden="true" focusable="false"><use href="#i-ext"/></svg></a>
+          </div>
+        </div>
+        <figure class="shot" style="--x:.53;--y:.53">
+          <div class="shot-frame">
+            <img src="assets/img/work/donset.jpg" width="390" height="720" loading="lazy" decoding="async" alt="DonSet home screen: top up airtime and data and pay bills from one wallet">
+            <span class="pin" aria-hidden="true"></span>
+          </div>
+          <figcaption class="callout">Confirmed or refunded</figcaption>
+          <div class="ziptag" aria-hidden="true"><svg viewBox="0 0 132 60" focusable="false"><path class="ziptag-body" d="M3 19L19 3H126a3 3 0 0 1 3 3v48a3 3 0 0 1-3 3H19L3 41z"/><circle class="ziptag-hole" cx="16" cy="30" r="4.6"/><path class="ziptag-loop" d="M18.5 32.5C14 41 4 50-2 50.5C-7 51-6 45-1.5 41C3 37 8 31 13.5 27.5"/><text class="ziptag-big" x="29" y="25">LIVE</text><text class="ziptag-small" x="29" y="36.5">OB-03 / PAYMENTS</text><path class="ziptag-code" d="M29 41h2v10h-2zM32.5 41h1v10h-1zM35 41h3v10h-3zM39.5 41h1v10h-1zM42.5 41h1.5v10h-1.5zM45 41h2.5v10h-2.5zM49 41h1v10h-1zM51 41h1v10h-1zM54 41h3v10h-3zM58 41h1.5v10h-1.5zM61 41h1v10h-1zM63 41h2v10h-2zM67 41h1v10h-1zM69 41h3v10h-3zM73.5 41h1.5v10h-1.5zM76 41h1v10h-1zM79 41h2.5v10h-2.5zM82.5 41h1v10h-1zM85 41h2v10h-2zM88 41h1v10h-1zM91 41h3v10h-3zM95 41h1.5v10h-1.5zM98 41h1v10h-1zM100 41h2v10h-2zM103.5 41h1v10h-1zM105.5 41h2.5v10h-2.5zM109.5 41h1v10h-1zM112 41h2v10h-2zM115 41h1v10h-1zM117.5 41h3v10h-3z"/></svg></div>
+        </figure>
+      </article>
+
+      <article class="work-row" data-row data-category="documents" id="docease" aria-labelledby="w-docease">
+        <div class="row-copy">
+          <h3 id="w-docease">DocEase</h3>
+          <p class="row-lead">Private PDF tools that run in your browser.</p>
+          <p class="row-body">A browser-based PDF workspace with eight everyday tools. All processing happens in your own browser, so documents are never uploaded, and the app is a static site with no backend.</p>
+          <ul class="feature-list"><li>Merge, split and optimize PDFs</li><li>Organize pages: reorder, rotate, remove</li><li>Images to PDF (JPG, PNG, WebP), and PDF to images as one ZIP</li><li>Watermarks and page numbers</li></ul>
+          <dl class="spec rivets"><div><dt>Object</dt><dd>PDF toolkit</dd></div><div><dt>Tools</dt><dd>8</dd></div><div><dt>Files uploaded</dt><dd>0</dd></div><div><dt>Stack</dt><dd>React 19 / TypeScript / pdf-lib / PDF.js</dd></div><div><dt>Status</dt><dd>Live</dd></div></dl>
+          <div class="row-actions">
+            <a class="btn btn-ink" href="https://docease-zeta.vercel.app" target="_blank" rel="noopener">Open DocEase <svg class="i" aria-hidden="true" focusable="false"><use href="#i-ext"/></svg></a>
+          </div>
+        </div>
+        <figure class="shot" style="--x:.76;--y:.386">
+          <div class="shot-frame">
+            <img src="assets/img/work/docease.jpg" width="390" height="720" loading="lazy" decoding="async" alt="DocEase home screen: private PDF tools that run in the browser">
+            <span class="pin" aria-hidden="true"></span>
+          </div>
+          <figcaption class="callout">Files never uploaded</figcaption>
+          <div class="ziptag" aria-hidden="true"><svg viewBox="0 0 132 60" focusable="false"><path class="ziptag-body" d="M3 19L19 3H126a3 3 0 0 1 3 3v48a3 3 0 0 1-3 3H19L3 41z"/><circle class="ziptag-hole" cx="16" cy="30" r="4.6"/><path class="ziptag-loop" d="M18.5 32.5C14 41 4 50-2 50.5C-7 51-6 45-1.5 41C3 37 8 31 13.5 27.5"/><text class="ziptag-big" x="29" y="25">LIVE</text><text class="ziptag-small" x="29" y="36.5">OB-04 / DOCUMENTS</text><path class="ziptag-code" d="M29 41h2v10h-2zM32.5 41h1v10h-1zM35 41h3v10h-3zM39.5 41h1v10h-1zM42.5 41h1.5v10h-1.5zM45 41h2.5v10h-2.5zM49 41h1v10h-1zM51 41h1v10h-1zM54 41h3v10h-3zM58 41h1.5v10h-1.5zM61 41h1v10h-1zM63 41h2v10h-2zM67 41h1v10h-1zM69 41h3v10h-3zM73.5 41h1.5v10h-1.5zM76 41h1v10h-1zM79 41h2.5v10h-2.5zM82.5 41h1v10h-1zM85 41h2v10h-2zM88 41h1v10h-1zM91 41h3v10h-3zM95 41h1.5v10h-1.5zM98 41h1v10h-1zM100 41h2v10h-2zM103.5 41h1v10h-1zM105.5 41h2.5v10h-2.5zM109.5 41h1v10h-1zM112 41h2v10h-2zM115 41h1v10h-1zM117.5 41h3v10h-3z"/></svg></div>
+        </figure>
+      </article>
+
+      <article class="work-row custom-row" data-row data-category="custom" id="custom" aria-labelledby="w-custom">
+        <div class="row-copy">
+          <h3 id="w-custom"><span class="q">Your project.</span></h3>
+          <p class="row-lead">Something that isn't on this page yet.</p>
+          <p class="row-body">Need software that doesn't exist yet, a database that handles a lot of transactions, or thorough testing before you launch? We build it and document it for Nigerian conditions: patchy networks, phone-first users and Naira payments.</p>
+          <ul class="feature-list"><li>Databases built for many transactions</li><li>Payment, SMS and other API integrations</li><li>Automated and manual testing before launch</li></ul>
+          <dl class="spec rivets"><div><dt>Type</dt><dd>Custom build</dd></div><div><dt>Registered</dt><dd>CAC BN 9343571</dd></div><div><dt>Status</dt><dd>Open slot</dd></div></dl>
+          <div class="row-actions">
+            <a class="btn btn-primary" href="index.html#request">Send a project request <svg class="i" aria-hidden="true" focusable="false"><use href="#i-arrow"/></svg></a>
+          </div>
+        </div>
+        <figure class="shot" aria-hidden="true">
+          <div class="shot-frame">
+            <div class="slot"><dl class="spec rivets"><div><dt>Slot</dt><dd>05</dd></div><div><dt>App</dt><dd>Yours</dd></div><div><dt>Status</dt><dd>Open</dd></div></dl></div>
+          </div>
+        </figure>
+      </article>
       </div>
     </div>
-  </div>
-</section>
+  </section>
 
-<!-- Footer -->
-<footer style="padding:3.5rem 0 2rem;border-top:1px solid var(--border-subtle);background:var(--bg-surface);">
-  <div class="container">
-    <div class="grid md:grid-cols-4 gap-8 pb-8" style="border-bottom:1px solid var(--border-subtle);">
-      <div class="md:col-span-2">
-        <a href="index.html" class="navbar-logo" style="margin-bottom:1rem;">
-          <svg viewBox="0 0 320 60" fill="none" xmlns="http://www.w3.org/2000/svg">
-            <g transform="translate(30, 30) scale(0.42)">
-              <circle cx="0" cy="0" r="58" fill="none" stroke="currentColor" stroke-width="1.2" stroke-dasharray="3 3.5" opacity="0.35"/>
-              <rect x="-24" y="-24" width="48" height="48" rx="7" fill="var(--bg-surface)" stroke="currentColor" stroke-width="2.2"/>
-              <circle cx="0" cy="0" r="5.5" fill="#38bdf8"/>
-            </g>
-            <text x="68" y="28" font-family="'Plus Jakarta Sans', system-ui, sans-serif" font-size="22" font-weight="800" fill="currentColor">OrchidByte</text>
-            <text x="69" y="44" font-family="'Plus Jakarta Sans', system-ui, sans-serif" font-size="7.2" font-weight="700" letter-spacing="2.2" fill="var(--brand-accent-text)">SOLUTIONS &amp; GENERAL SERVICES</text>
-          </svg>
-        </a>
-        <p style="font-size:0.88rem;line-height:1.7;max-width:340px;margin-bottom:1rem;">
-          Technology · Innovation · Solutions. Registered entity under the Corporate Affairs Commission (CAC) Federal Republic of Nigeria.
-        </p>
-        <div class="badge-cac">
-          <span>CAC BN: 9343571</span>
-        </div>
-      </div>
-
+  <section class="cta-band" aria-labelledby="cta-title">
+    <div class="wrap cta-band-inner">
       <div>
-        <div style="font-size:0.75rem;text-transform:uppercase;letter-spacing:0.12em;color:var(--text-muted);font-weight:700;margin-bottom:1rem;">Navigation</div>
-        <div class="flex flex-col gap-2">
-          <a href="index.html" class="nav-link">Home</a>
-          <a href="index.html#about" class="nav-link">About Company</a>
-          <a href="index.html#services" class="nav-link">Our Services</a>
-          <a href="projects.html" class="nav-link active">Projects Portfolio</a>
-          <a href="index.html#contact" class="nav-link">Contact Desk</a>
-        </div>
+        <h2 id="cta-title"><span class="q">Have something in mind?</span></h2>
+        <p>Send a project request and a senior engineer will reply within one business day.</p>
       </div>
-
-      <div>
-        <div style="font-size:0.75rem;text-transform:uppercase;letter-spacing:0.12em;color:var(--text-muted);font-weight:700;margin-bottom:1rem;">Contact &amp; HQ</div>
-        <div style="font-size:0.85rem;color:var(--text-secondary);line-height:1.8;">
-          <div>Kano State, Nigeria</div>
-          <div><a href="mailto:info@orchidbyte-solutions.com.ng" style="color:var(--brand-cyan);word-break:break-all;">info@orchidbyte-solutions.com.ng</a></div>
-          <div>+234 815 666 1246</div>
-        </div>
+      <div class="cta-actions">
+        <a class="btn btn-primary" href="index.html#request">Send a project request <svg class="i" aria-hidden="true" focusable="false"><use href="#i-arrow"/></svg></a>
+        <a class="btn btn-ghost" href="https://wa.me/2348156661246?text=Hello%20OrchidByte%2C%20I%20would%20like%20to%20discuss%20a%20project." target="_blank" rel="noopener">Chat on WhatsApp <svg class="i" aria-hidden="true" focusable="false"><use href="#i-wa"/></svg></a>
       </div>
     </div>
+  </section>
+</main>
 
-    <div class="flex flex-wrap justify-between items-center gap-3" style="padding-top:1.5rem;">
-      <p style="font-size:0.82rem;color:var(--text-muted);">
-        © 2025–2026 OrchidByte Solutions &amp; General Services (BN: 9343571). All rights reserved.
-      </p>
-      <div class="flex gap-4">
-        <a href="privacy-policy.html" style="font-size:0.82rem;color:var(--text-muted);">Privacy Policy</a>
-        <a href="terms.html" style="font-size:0.82rem;color:var(--text-muted);">Terms of Service</a>
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-mark">
+      <svg viewBox="0 0 48 48" aria-hidden="true" focusable="false"><use href="#logo"/></svg>
+      <span class="footer-word">OrchidByte</span>
+    </div>
+    <p class="footer-sub mono">Solutions &amp; General Services / Technology · Innovation · Solutions</p>
+    <div class="footer-grid">
+      <div class="footer-col">
+        <h2 class="q">Company</h2>
+        <p>Registered with the Corporate Affairs Commission (CAC), Federal Republic of Nigeria.</p>
+        <span class="footer-cac mono">CAC BN 9343571</span>
       </div>
+      <div class="footer-col">
+        <h2 class="q">Pages</h2>
+        <ul>
+          <li><a href="projects.html">Work</a></li>
+          <li><a href="index.html#services">Services</a></li>
+          <li><a href="index.html#process">How it works</a></li>
+          <li><a href="index.html#faq">Questions</a></li>
+          <li><a href="index.html#request">Send a request</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h2 class="q">Live apps</h2>
+        <ul>
+          <li><a href="https://schoolsync.orchidbyte.com.ng" target="_blank" rel="noopener">SchoolSync</a></li>
+          <li><a href="https://fimrash-logistics.vercel.app" target="_blank" rel="noopener">Fimrash Logistics</a></li>
+          <li><a href="https://donset.com.ng" target="_blank" rel="noopener">DonSet</a></li>
+          <li><a href="https://docease-zeta.vercel.app" target="_blank" rel="noopener">DocEase</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h2 class="q">Contact</h2>
+        <ul>
+          <li><a href="https://wa.me/2348156661246" target="_blank" rel="noopener">WhatsApp</a></li>
+          <li><a href="mailto:info@orchidbyte.com.ng">Email</a></li>
+          <li><a href="tel:+2348156661246">+234 815 666 1246</a></li>
+          <li><span>Kano State, Nigeria</span></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-base">
+      <p>© 2025–<span data-year>2026</span> OrchidByte Solutions &amp; General Services (BN: 9343571). All rights reserved.</p>
+      <p><a href="privacy-policy.html">Privacy policy</a> &nbsp;/&nbsp; <a href="terms.html">Terms of service</a></p>
     </div>
   </div>
 </footer>
 
-<script src="assets/js/main.js"></script>
+<div class="mobile-bar" data-float>
+  <a class="btn btn-ghost" href="https://wa.me/2348156661246?text=Hello%20OrchidByte%2C%20I%20would%20like%20to%20discuss%20a%20project." target="_blank" rel="noopener">WhatsApp <svg class="i" aria-hidden="true" focusable="false"><use href="#i-wa"/></svg></a>
+  <a class="btn btn-primary" href="index.html#request">Send request <svg class="i" aria-hidden="true" focusable="false"><use href="#i-arrow"/></svg></a>
+</div>
+<a class="btn btn-ink btn-sm wa-float" data-float href="https://wa.me/2348156661246?text=Hello%20OrchidByte%2C%20I%20would%20like%20to%20discuss%20a%20project." target="_blank" rel="noopener">WhatsApp <svg class="i" aria-hidden="true" focusable="false"><use href="#i-wa"/></svg></a>
+
+<script src="assets/js/main.js" defer></script>
 </body>
 </html>

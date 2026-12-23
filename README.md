@@ -5,7 +5,7 @@
 > Registered Entity: **Corporate Affairs Commission (CAC) Nigeria — BN: 9343571**  
 > Operational HQ: **Kano State, Nigeria**  
 > Official Domain: **https://orchidbyte-solutions.com.ng**  
-> Inquiries: **info@orchidbyte-solutions.com.ng**
+> Inquiries: **info@orchidbyte.com.ng**
 
 ---
 
@@ -72,7 +72,7 @@ Then visit `http://localhost:8000` in your web browser.
 ### Production Deployment
 1. Upload all repository files to your web root (`public_html` or `/var/www/html`).
 2. Ensure PHP 8.0+ is enabled with standard mail or SMTP integration.
-3. Configure your domain DNS records (SPF, DKIM, DMARC) for `@orchidbyte-solutions.com.ng` to ensure reliable email delivery.
+3. Configure your domain DNS records (SPF, DKIM, DMARC) for `@orchidbyte.com.ng` to ensure reliable email delivery.
 
 ---
 

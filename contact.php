@@ -54,7 +54,7 @@ if (!filter_var($email, FILTER_VALIDATE_EMAIL)) {
 $email = filter_var($email, FILTER_SANITIZE_EMAIL);
 
 // 5. Build Email Content
-$to           = 'info@orchidbyte-solutions.com.ng';
+$to           = 'info@orchidbyte.com.ng';
 $emailSubject = 'OrchidByte Consultation: ' . ($subject !== '' ? $subject : $service);
 
 $body  = "========================================================\n";
@@ -74,7 +74,7 @@ $body .= "-----------------------------------------------------\n\n";
 $body .= "OrchidByte Solutions & General Services (BN: 9343571)\n";
 $body .= "Kano, Nigeria | https://orchidbyte-solutions.com.ng\n";
 
-$headers  = "From: OrchidByte Portal <noreply@orchidbyte-solutions.com.ng>\r\n";
+$headers  = "From: OrchidByte Portal <noreply@orchidbyte.com.ng>\r\n";
 $headers .= "Reply-To: $email\r\n";
 $headers .= "X-Mailer: PHP/" . phpversion() . "\r\n";
 $headers .= "MIME-Version: 1.0\r\n";
@@ -87,6 +87,6 @@ if (@mail($to, $emailSubject, $body, $headers)) {
     http_response_code(500);
     echo json_encode([
         'success' => false, 
-        'message' => 'Mail delivery could not complete automatically. Please reach us immediately via WhatsApp or direct email at info@orchidbyte-solutions.com.ng'
+        'message' => 'Mail delivery could not complete automatically. Please reach us immediately via WhatsApp or direct email at info@orchidbyte.com.ng'
     ]);
 }

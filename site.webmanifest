@@ -1,11 +1,11 @@
 {
   "name": "OrchidByte Solutions & General Services",
   "short_name": "OrchidByte",
-  "description": "Enterprise Technology, Innovation & Hardened Digital Solutions",
+  "description": "Software for schools and businesses in Kano and across Northern Nigeria.",
   "start_url": "/index.html",
   "display": "standalone",
-  "background_color": "#060b13",
-  "theme_color": "#2563eb",
+  "background_color": "#f2f2ef",
+  "theme_color": "#f2f2ef",
   "icons": [
     {
       "src": "assets/brand/favicon-32x32.png",
@@ -29,4 +29,3 @@
     }
   ]
 }
-
