@@ -1,0 +1,4 @@
+{
+  "prompt": "Origin: rendered from code for the December 2026 OrchidByte redesign (\"Quoted Labels\" world). Multi-size favicon (16, 32 and 48 px) at the site root: the redrawn chip mark (assets/brand/mark.svg: ink chip body, three leads per side, orange #ff5a00 centre node), transparent background, packed into ICO with Pillow. ICO has no text field, so this note lives in a favicon.ico.json sidecar. Rendered with Playwright Chromium from HTML/SVG, then saved with Pillow. Fonts: Big Shoulders Display and Martian Mono (OFL, self-hosted in assets/fonts). Not generated; no prompt.",
+  "createdAt": "2026-12-23T13:10:42.901Z"
+}

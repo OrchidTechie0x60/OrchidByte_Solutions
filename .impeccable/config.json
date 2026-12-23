@@ -1,0 +1,14 @@
+{
+  "detector": {
+    "ignoreRules": [],
+    "ignoreFiles": [],
+    "ignoreValues": [
+      {
+        "rule": "design-system-radius",
+        "value": "2px)",
+        "createdAt": "2026-12-23T13:14:48.375Z",
+        "reason": "Claude, verified in main.css L1846: border-radius: calc(var(--radius) - 2px) is the 5px plate token minus the 2px border, the concentric inner corner of the request panel's hazard hem; the detector reads the calc tail '2px)' as a literal radius"
+      }
+    ]
+  }
+}

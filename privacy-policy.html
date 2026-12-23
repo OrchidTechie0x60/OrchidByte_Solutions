@@ -1,24 +1,45 @@
 <!DOCTYPE html>
-<html lang="en" data-theme="dark">
+<html lang="en" class="no-js" data-theme="light">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Privacy Policy — OrchidByte Solutions &amp; General Services</title>
-  <meta name="description" content="Privacy Policy governing personal data collection, processing, and NDPR compliance at OrchidByte Solutions &amp; General Services (CAC BN: 9343571)." />
-  
-  <!-- Favicons & App Icons -->
-  <link rel="icon" type="image/svg+xml" href="assets/brand/favicon.svg" />
-  <link rel="icon" type="image/png" sizes="32x32" href="assets/brand/favicon-32x32.png" />
-  <link rel="icon" type="image/png" sizes="16x16" href="assets/brand/favicon-16x16.png" />
-  <link rel="apple-touch-icon" sizes="180x180" href="assets/brand/apple-touch-icon.png" />
-  <link rel="shortcut icon" href="favicon.ico" />
-  <link rel="manifest" href="site.webmanifest" />
-  <meta name="theme-color" content="#060b13" media="(prefers-color-scheme: dark)" />
-  <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)" />
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Privacy policy | OrchidByte Solutions</title>
+  <meta name="description" content="How OrchidByte Solutions collects, processes and protects your information in accordance with Nigeria's Data Protection Act (NDPR).">
+  <link rel="canonical" href="https://www.orchidbyte.com.ng/privacy-policy.html">
+  <script>
+    (function (d) {
+      d.classList.remove('no-js');
+      d.classList.add('js');
+      var t = 'light';
+      try {
+        var s = localStorage.getItem('ob_theme_v2');
+        t = s === 'dark' || s === 'light' ? s : (window.matchMedia && matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+      } catch (e) {}
+      d.setAttribute('data-theme', t);
+    })(document.documentElement);
+  </script>
+  <link rel="preload" href="assets/fonts/bigshoulders-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/archivo-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="assets/css/main.css">
 
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link rel="stylesheet" href="assets/css/main.css" />
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="OrchidByte Solutions">
+  <meta property="og:title" content="Privacy policy | OrchidByte Solutions">
+  <meta property="og:description" content="How OrchidByte Solutions handles personal data under the NDPR.">
+  <meta property="og:url" content="https://www.orchidbyte.com.ng/privacy-policy.html">
+  <meta property="og:image" content="https://www.orchidbyte.com.ng/assets/brand/og-card.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="OrchidByte Solutions: software for schools and businesses, built in Kano.">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <link rel="icon" href="favicon.ico" sizes="32x32">
+  <link rel="icon" type="image/svg+xml" href="assets/brand/favicon.svg">
+  <link rel="apple-touch-icon" href="assets/brand/apple-touch-icon.png">
+  <link rel="manifest" href="site.webmanifest">
+  <meta name="theme-color" content="#f2f2ef" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#0e0e0e" media="(prefers-color-scheme: dark)">
+
   <!-- Vercel Web Analytics and Speed Insights (served by Vercel at /_vercel/) -->
   <script>
     window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };
@@ -28,241 +49,218 @@
   <script defer src="/_vercel/speed-insights/script.js"></script>
 </head>
 <body>
+<a class="skip-link" href="#main">Skip to content</a>
 
-<!-- Floating WhatsApp Quick-Connect -->
-<a href="https://wa.me/2348156661246?text=Hello%20OrchidByte%20Solutions%2C%20I%20have%20an%20inquiry%20regarding%20your%20services" 
-   class="whatsapp-float" 
-   target="_blank" 
-   rel="noopener noreferrer" 
-   aria-label="Direct WhatsApp Consultation with Senior Engineer">
-  <svg width="20" height="20" fill="currentColor" viewBox="0 0 24 24">
-    <path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.48 8.414-.003 6.557-5.338 11.892-11.893 11.892-1.99-.001-3.951-.5-5.688-1.448l-6.305 1.654zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884-.001 2.225.651 3.891 1.746 5.634l-.999 3.648 3.742-.981zm11.387-5.464c-.074-.124-.272-.198-.57-.347-.297-.149-1.758-.868-2.031-.967-.272-.099-.47-.149-.669.149-.198.297-.768.967-.941 1.165-.173.198-.347.223-.644.074-.297-.149-1.255-.462-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.521.151-.172.2-.296.3-.495.099-.198.05-.372-.025-.521-.075-.148-.669-1.611-.916-2.206-.242-.579-.487-.501-.669-.51l-.57-.01c-.198 0-.52.074-.792.372s-1.04 1.016-1.04 2.479 1.065 2.876 1.213 3.074c.149.198 2.095 3.2 5.076 4.487.709.306 1.263.489 1.694.626.712.226 1.36.194 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.695.248-1.29.173-1.414z"/>
-  </svg>
-  <span>Direct WhatsApp</span>
-</a>
+<svg class="sprite" aria-hidden="true" focusable="false">
+  <symbol id="logo" viewBox="0 0 48 48">
+    <g fill="currentColor">
+      <rect x="15.5" y="5" width="3" height="5"/><rect x="22.5" y="1" width="3" height="9"/><rect x="29.5" y="5" width="3" height="5"/>
+      <rect x="15.5" y="38" width="3" height="5"/><rect x="22.5" y="38" width="3" height="9"/><rect x="29.5" y="38" width="3" height="5"/>
+      <rect x="5" y="15.5" width="5" height="3"/><rect x="1" y="22.5" width="9" height="3"/><rect x="5" y="29.5" width="5" height="3"/>
+      <rect x="38" y="15.5" width="5" height="3"/><rect x="38" y="22.5" width="9" height="3"/><rect x="38" y="29.5" width="5" height="3"/>
+      <rect x="9" y="9" width="30" height="30" rx="2"/>
+    </g>
+    <rect x="15" y="15" width="18" height="18" rx="1" style="fill:var(--logo-die,#fff)"/>
+    <circle cx="12.6" cy="12.6" r="1.5" style="fill:var(--logo-die,#fff)"/>
+    <circle cx="24" cy="24" r="4.6" fill="#ff5a00"/>
+  </symbol>
+  <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M3.5 12h16M13.5 5.5 20 12l-6.5 6.5"/></symbol>
+  <symbol id="i-ext" viewBox="0 0 24 24"><path d="M7 17 17 7M8.5 7H17v8.5"/></symbol>
+  <symbol id="i-menu" viewBox="0 0 24 24"><path d="M3 6.5h18M3 12h18M3 17.5h18"/></symbol>
+  <symbol id="i-close" viewBox="0 0 24 24"><path d="m5.5 5.5 13 13M18.5 5.5l-13 13"/></symbol>
+  <symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 4v16M4 12h16"/></symbol>
+  <symbol id="i-copy" viewBox="0 0 24 24"><path d="M8.5 8.5h11v11h-11z"/><path d="M15.5 4.5h-11v11"/></symbol>
+  <symbol id="i-check" viewBox="0 0 24 24"><path d="m4.5 12.5 5 5 10-11"/></symbol>
+  <symbol id="i-alert" viewBox="0 0 24 24"><path d="M12 3.5 2.5 20h19z"/><path d="M12 10v4.5M12 16.8v.4"/></symbol>
+  <symbol id="i-mail" viewBox="0 0 24 24"><path d="M3 5.5h18v13H3z"/><path d="m3.5 6.5 8.5 6.5 8.5-6.5"/></symbol>
+  <symbol id="i-phone" viewBox="0 0 24 24"><path d="M5 3.5h3.5l2 5-2.5 1.6a10.5 10.5 0 0 0 5.9 5.9l1.6-2.5 5 2V19a1.5 1.5 0 0 1-1.5 1.5A16.5 16.5 0 0 1 3.5 5 1.5 1.5 0 0 1 5 3.5z"/></symbol>
+  <symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 21s-6.5-6-6.5-11a6.5 6.5 0 0 1 13 0c0 5-6.5 11-6.5 11z"/><circle cx="12" cy="10" r="2.3"/></symbol>
+  <symbol id="i-wa" viewBox="0 0 24 24"><path style="fill:currentColor;stroke:none" d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.48 8.414-.003 6.557-5.338 11.892-11.893 11.892-1.99-.001-3.951-.5-5.688-1.448l-6.305 1.654zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884-.001 2.225.651 3.891 1.746 5.634l-.999 3.648 3.742-.981zm11.387-5.464c-.074-.124-.272-.198-.57-.347-.297-.149-1.758-.868-2.031-.967-.272-.099-.47-.149-.669.149-.198.297-.768.967-.941 1.165-.173.198-.347.223-.644.074-.297-.149-1.255-.462-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.521.151-.172.2-.296.3-.495.099-.198.05-.372-.025-.521-.075-.148-.669-1.611-.916-2.206-.242-.579-.487-.501-.669-.51l-.57-.01c-.198 0-.52.074-.792.372s-1.04 1.016-1.04 2.479 1.065 2.876 1.213 3.074c.149.198 2.095 3.2 5.076 4.487.709.306 1.263.489 1.694.626.712.226 1.36.194 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.695.248-1.29.173-1.414z"/></symbol>
+</svg>
 
-<!-- Navbar -->
-<nav id="navbar">
-  <div class="container flex items-center justify-between">
-    <a href="index.html" class="flex items-center gap-2" style="text-decoration:none;" aria-label="OrchidByte Solutions Home">
-      <svg height="40" viewBox="0 0 320 60" fill="none" xmlns="http://www.w3.org/2000/svg">
-        <g transform="translate(30, 30) scale(0.42)">
-          <circle cx="0" cy="0" r="58" fill="none" stroke="currentColor" stroke-width="1.2" stroke-dasharray="3 3.5" opacity="0.35"/>
-          <line x1="0" y1="-24" x2="0" y2="-45" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/>
-          <line x1="0" y1="24" x2="0" y2="45" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/>
-          <line x1="-24" y1="0" x2="-45" y2="0" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/>
-          <line x1="24" y1="0" x2="45" y2="0" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/>
-          <circle cx="0" cy="-58" r="4.2" fill="#38bdf8"/>
-          <circle cx="0" cy="58" r="4.2" fill="#38bdf8"/>
-          <rect x="-24" y="-24" width="48" height="48" rx="7" fill="var(--bg-surface)" stroke="currentColor" stroke-width="2.2"/>
-          <circle cx="0" cy="0" r="5.5" fill="#38bdf8"/>
-        </g>
-        <text x="68" y="28" font-family="'Plus Jakarta Sans', system-ui, sans-serif" font-size="22" font-weight="800" fill="currentColor">OrchidByte</text>
-        <text x="69" y="44" font-family="'Plus Jakarta Sans', system-ui, sans-serif" font-size="7.2" font-weight="700" letter-spacing="2.2" fill="var(--brand-accent-text)">SOLUTIONS &amp; GENERAL SERVICES</text>
-      </svg>
+<header class="site-header">
+  <div class="wrap bar">
+    <a class="brand" href="index.html" aria-label="OrchidByte Solutions, home">
+      <svg viewBox="0 0 48 48" aria-hidden="true" focusable="false"><use href="#logo"/></svg>
+      <span class="brand-word">OrchidByte</span>
     </a>
-
-    <div class="hidden md:flex items-center gap-8">
-      <a href="index.html#about" class="nav-link">About</a>
-      <a href="index.html#services" class="nav-link">Services</a>
-      <a href="projects.html" class="nav-link">Projects</a>
-      <a href="index.html#faqs" class="nav-link">FAQs</a>
-      <a href="index.html#contact" class="nav-link">Contact</a>
-      
-      <button id="theme-toggle" class="btn-theme-toggle" aria-label="Toggle theme">
-        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/></svg>
+    <nav class="nav" aria-label="Main">
+      <a href="projects.html"><span class="q">Work</span></a>
+      <a href="index.html#services"><span class="q">Services</span></a>
+      <a href="index.html#process"><span class="q">How it works</span></a>
+      <a href="index.html#faq"><span class="q">Questions</span></a>
+    </nav>
+    <div class="header-actions">
+      <button class="theme-toggle" type="button" data-theme-toggle aria-pressed="false">
+        <span>Dark<span class="visually-hidden"> mode</span></span>
+        <span class="state q" aria-hidden="true">OFF</span>
       </button>
-
-      <a href="index.html#contact" class="btn-primary" style="padding:0.6rem 1.35rem;font-size:0.8rem;">Request a Proposal</a>
-    </div>
-
-    <div class="flex items-center gap-2 md:hidden">
-      <button id="theme-toggle-mobile" class="btn-theme-toggle" aria-label="Toggle theme">
-        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/></svg>
-      </button>
-      <button id="menu-toggle" class="btn-icon" aria-label="Open Navigation Menu">
-        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+      <a class="btn btn-primary btn-sm header-cta" href="index.html#request">Send request <svg class="i" aria-hidden="true" focusable="false"><use href="#i-arrow"/></svg></a>
+      <button class="menu-btn" type="button" data-menu-open aria-expanded="false" aria-controls="drawer">
+        <svg class="i" aria-hidden="true" focusable="false"><use href="#i-menu"/></svg> Menu
       </button>
     </div>
-  </div>
-</nav>
-
-<!-- Mobile Navigation Drawer -->
-<div id="mobile-menu" aria-label="Mobile Navigation Drawer">
-  <div>
-    <div class="mobile-menu-header">
-      <div style="font-weight:800;font-size:1.15rem;color:var(--text-primary);display:flex;align-items:center;gap:0.5rem;">
-        <span style="color:var(--brand-cyan);">●</span> OrchidByte Solutions
-      </div>
-      <button id="menu-close" class="btn-icon" aria-label="Close menu">
-        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="4" y1="4" x2="20" y2="20"/><line x1="20" y1="4" x2="4" y2="20"/></svg>
-      </button>
-    </div>
-
-    <div class="mobile-menu-links">
-      <a href="index.html" class="nav-link"><span>Home</span> <span>→</span></a>
-      <a href="index.html#about" class="nav-link"><span>About Company</span> <span>→</span></a>
-      <a href="index.html#services" class="nav-link"><span>Services</span> <span>→</span></a>
-      <a href="projects.html" class="nav-link"><span>Projects Portfolio</span> <span>→</span></a>
-      <a href="index.html#faqs" class="nav-link"><span>Frequently Asked</span> <span>→</span></a>
-      <a href="index.html#contact" class="nav-link"><span>Contact Us</span> <span>→</span></a>
-    </div>
-  </div>
-
-  <div class="mobile-menu-footer">
-    <a href="index.html#contact" class="btn-primary" style="width:100%;">Request a Proposal</a>
-    <a href="https://wa.me/2348156661246" class="btn-outline" style="width:100%;" target="_blank" rel="noopener noreferrer">Chat on WhatsApp</a>
-    <div style="text-align:center;padding-top:0.5rem;">
-      <span class="badge-cac" style="font-size:0.72rem;">CAC Nigeria BN: 9343571</span>
-    </div>
-  </div>
-</div>
-
-<!-- Page Header -->
-<header class="page-header">
-  <div class="container">
-    <span class="section-eyebrow">Legal &amp; Compliance</span>
-    <h1 class="hero-title" style="font-size:clamp(2.5rem, 5vw, 4rem);margin-bottom:1rem;">Privacy Policy</h1>
-    <p style="font-size:1.05rem;max-width:620px;line-height:1.75;">
-      Your data protection rights. This policy explains how OrchidByte Solutions collects, processes, and protects your information in accordance with Nigeria's Data Protection Act (NDPR).
-    </p>
   </div>
 </header>
 
-<!-- Main Content Layout -->
-<div class="container">
-  <div class="content-layout">
-    <!-- Sidebar Table of Contents -->
-    <aside class="sidebar">
-      <div class="toc-title">Index</div>
-      <a href="#overview" class="toc-link">1. Overview</a>
-      <a href="#controller" class="toc-link">2. Data Controller</a>
-      <a href="#collection" class="toc-link">3. Data We Collect</a>
-      <a href="#usage" class="toc-link">4. How We Use Data</a>
-      <a href="#legal-basis" class="toc-link">5. Legal Basis (NDPR)</a>
-      <a href="#retention" class="toc-link">6. Data Retention</a>
-      <a href="#security" class="toc-link">7. Security Measures</a>
-      <a href="#sharing" class="toc-link">8. Data Sharing</a>
-      <a href="#rights" class="toc-link">9. Your NDPR Rights</a>
-      <a href="#cookies" class="toc-link">10. Cookies Policy</a>
-      <a href="#contact-privacy" class="toc-link">11. Contact &amp; Inquiries</a>
-    </aside>
-
-    <!-- Document Body -->
-    <main class="doc-content">
-      <div class="doc-meta">
-        <div>
-          <div class="doc-meta-label">Effective Date</div>
-          <div style="font-weight:600;">30 May 2025</div>
-        </div>
-        <div>
-          <div class="doc-meta-label">Jurisdiction</div>
-          <div style="font-weight:600;">Federal Republic of Nigeria</div>
-        </div>
-        <div>
-          <div class="doc-meta-label">Entity Verification</div>
-          <div style="font-weight:600;color:var(--brand-cyan);">CAC BN: 9343571</div>
-        </div>
-      </div>
-
-      <div class="highlight-box">
-        <p><strong>NDPR Compliance Commitment:</strong> OrchidByte Solutions &amp; General Services processes all client data in strict conformity with the Nigeria Data Protection Act and international best practices for data sovereignty and confidentiality.</p>
-      </div>
-
-      <!-- Section 1 -->
-      <div class="section-block" id="overview">
-        <span class="section-number">Section 01</span>
-        <h2 class="section-heading">Overview</h2>
-        <p>This Privacy Policy applies to personal data collected through our website (https://orchidbyte-solutions.com.ng), our software platforms (e.g. SchoolSync, GovTrack), and all client advisory services provided by OrchidByte Solutions &amp; General Services.</p>
-      </div>
-      <div class="doc-divider"></div>
-
-      <!-- Section 2 -->
-      <div class="section-block" id="controller">
-        <span class="section-number">Section 02</span>
-        <h2 class="section-heading">Data Controller</h2>
-        <p>OrchidByte Solutions &amp; General Services operates as the Data Controller under the Nigeria Data Protection Regulation:</p>
-        <ul>
-          <li><strong>Entity:</strong> OrchidByte Solutions &amp; General Services</li>
-          <li><strong>Registration:</strong> Corporate Affairs Commission Nigeria (BN: 9343571)</li>
-          <li><strong>Headquarters:</strong> Kano State, Nigeria</li>
-          <li><strong>Official Inquiries:</strong> info@orchidbyte-solutions.com.ng</li>
-        </ul>
-      </div>
-      <div class="doc-divider"></div>
-
-      <!-- Section 3 -->
-      <div class="section-block" id="collection">
-        <span class="section-number">Section 03</span>
-        <h2 class="section-heading">Data We Collect</h2>
-        <p>We only collect data necessary to respond to your technical requests and deliver software services:</p>
-        <ul>
-          <li><strong>Contact Information:</strong> Name, work email address, telephone/WhatsApp number, and organization name.</li>
-          <li><strong>Project Specifications:</strong> Technical briefs, infrastructure requirements, and budget ranges submitted via our proposal forms.</li>
-          <li><strong>Technical Metadata:</strong> IP address, browser type, and anonymous access timestamps for server security logging.</li>
-        </ul>
-      </div>
-      <div class="doc-divider"></div>
-
-      <!-- Section 9: Rights -->
-      <div class="section-block" id="rights">
-        <span class="section-number">Section 09</span>
-        <h2 class="section-heading">Your NDPR Rights</h2>
-        <p>Under Nigerian data protection law, you possess enforceable rights over your personal data:</p>
-        
-        <div class="rights-grid">
-          <div class="right-card">
-            <div class="right-card-title">Right to Access</div>
-            <p>Request verification and copies of any personal data we hold.</p>
-          </div>
-          <div class="right-card">
-            <div class="right-card-title">Right to Rectification</div>
-            <p>Request correction of inaccurate or incomplete records.</p>
-          </div>
-          <div class="right-card">
-            <div class="right-card-title">Right to Erasure</div>
-            <p>Request deletion of your data when no longer legally required.</p>
-          </div>
-          <div class="right-card">
-            <div class="right-card-title">Right to Portability</div>
-            <p>Receive your information in a structured, machine-readable format.</p>
-          </div>
-        </div>
-        <p>To exercise any of these rights, transmit a written notice to <strong>info@orchidbyte-solutions.com.ng</strong> with the subject line <em>"Data Rights Request"</em>. Responses are provided within 30 days without fee.</p>
-      </div>
-      <div class="doc-divider"></div>
-
-      <!-- Section 11: Contact -->
-      <div class="section-block" id="contact-privacy">
-        <span class="section-number">Section 11</span>
-        <h2 class="section-heading">Privacy Office Contact</h2>
-        <p>For inquiries regarding data protection compliance, reach our designated privacy officers:</p>
-        <ul>
-          <li><strong>Email:</strong> info@orchidbyte-solutions.com.ng</li>
-          <li><strong>Phone:</strong> +234 815 666 1246</li>
-          <li><strong>Corporate Registration:</strong> CAC BN: 9343571</li>
-          <li><strong>Supervisory Authority:</strong> National Information Technology Development Agency (NITDA) at nitda.gov.ng</li>
-        </ul>
-      </div>
-
-    </main>
+<div class="drawer" id="drawer" role="dialog" aria-modal="true" aria-label="Menu" inert>
+  <div class="drawer-top">
+    <a class="brand" href="index.html" aria-label="OrchidByte Solutions, home">
+      <svg viewBox="0 0 48 48" aria-hidden="true" focusable="false"><use href="#logo"/></svg>
+      <span class="brand-word">OrchidByte</span>
+    </a>
+    <button class="drawer-close" type="button" data-menu-close>
+      <svg class="i" aria-hidden="true" focusable="false"><use href="#i-close"/></svg> Close
+    </button>
+  </div>
+  <nav class="drawer-links" aria-label="Menu">
+    <a href="projects.html"><span class="q">Work</span><svg class="i" aria-hidden="true" focusable="false"><use href="#i-arrow"/></svg></a>
+    <a href="index.html#services"><span class="q">Services</span><svg class="i" aria-hidden="true" focusable="false"><use href="#i-arrow"/></svg></a>
+    <a href="index.html#process"><span class="q">How it works</span><svg class="i" aria-hidden="true" focusable="false"><use href="#i-arrow"/></svg></a>
+    <a href="index.html#faq"><span class="q">Questions</span><svg class="i" aria-hidden="true" focusable="false"><use href="#i-arrow"/></svg></a>
+  </nav>
+  <div class="drawer-foot">
+    <a class="btn btn-primary" href="index.html#request">Send a project request <svg class="i" aria-hidden="true" focusable="false"><use href="#i-arrow"/></svg></a>
+    <a class="btn btn-ghost" href="https://wa.me/2348156661246?text=Hello%20OrchidByte%2C%20I%20would%20like%20to%20discuss%20a%20project." target="_blank" rel="noopener">Chat on WhatsApp <svg class="i" aria-hidden="true" focusable="false"><use href="#i-wa"/></svg></a>
+    <button class="drawer-theme" type="button" data-theme-toggle aria-pressed="false">
+      <span>Dark mode</span>
+      <span class="state q" aria-hidden="true">OFF</span>
+    </button>
+    <p class="drawer-meta mono">CAC BN 9343571 / Kano, Nigeria</p>
   </div>
 </div>
 
-<!-- Footer -->
-<footer style="padding:4rem 0 2rem;border-top:1px solid var(--border-subtle);background:var(--bg-surface);">
-  <div class="container flex flex-wrap justify-between items-center gap-4">
-    <p style="font-size:0.85rem;color:var(--text-muted);">
-      © 2025–2026 OrchidByte Solutions &amp; General Services (BN: 9343571). All rights reserved.
-    </p>
-    <div class="flex gap-4">
-      <a href="index.html" style="font-size:0.85rem;color:var(--text-muted);">Home</a>
-      <a href="projects.html" style="font-size:0.85rem;color:var(--text-muted);">Projects</a>
-      <a href="terms.html" style="font-size:0.85rem;color:var(--text-muted);">Terms of Service</a>
+<main id="main">
+
+  <section class="page-head" aria-labelledby="page-title">
+    <div class="wrap page-head-grid">
+      <div>
+        <h1 id="page-title"><span class="q q-hang">Privacy policy.</span></h1>
+        <p class="lead">Your data protection rights. This policy explains how OrchidByte Solutions collects, processes, and protects your information in accordance with Nigeria's Data Protection Act (NDPR).</p>
+      </div>
+      <dl class="spec rivets"><div><dt>Effective date</dt><dd>30 May 2025</dd></div><div><dt>Jurisdiction</dt><dd>Federal Republic of Nigeria</dd></div><div><dt>Entity verification</dt><dd>CAC BN: 9343571</dd></div></dl>
+    </div>
+  </section>
+
+  <div class="wrap doc">
+    <nav class="toc" aria-labelledby="toc-title">
+      <h2 id="toc-title"><span class="q">Contents</span></h2>
+      <ol>
+          <li><a href="#overview"><span class="mono">01</span> Overview</a></li>
+          <li><a href="#controller"><span class="mono">02</span> Data Controller</a></li>
+          <li><a href="#collection"><span class="mono">03</span> Data We Collect</a></li>
+          <li><a href="#rights"><span class="mono">04</span> Your NDPR Rights</a></li>
+          <li><a href="#contact-privacy"><span class="mono">05</span> Privacy Office Contact</a></li>
+      </ol>
+    </nav>
+    <article class="doc-body">
+      <div class="doc-notice rivets">
+        <p><strong>NDPR Compliance Commitment:</strong> OrchidByte Solutions &amp; General Services processes all client data in strict conformity with the Nigeria Data Protection Act and international best practices for data sovereignty and confidentiality.</p>
+      </div>
+
+        <section id="overview" aria-labelledby="s-overview">
+          <h2 id="s-overview">Overview</h2>
+          <p>This Privacy Policy applies to personal data collected through our website (https://www.orchidbyte.com.ng), our software platforms (e.g. SchoolSync), and all client advisory services provided by OrchidByte Solutions &amp; General Services.</p>
+        </section>
+        <section id="controller" aria-labelledby="s-controller">
+          <h2 id="s-controller">Data Controller</h2>
+          <p>OrchidByte Solutions &amp; General Services operates as the Data Controller under the Nigeria Data Protection Regulation:</p>
+          <ul>
+            <li><strong>Entity:</strong> OrchidByte Solutions &amp; General Services</li>
+            <li><strong>Registration:</strong> Corporate Affairs Commission Nigeria (BN: 9343571)</li>
+            <li><strong>Headquarters:</strong> Kano State, Nigeria</li>
+            <li><strong>Official Inquiries:</strong> info@orchidbyte.com.ng</li>
+          </ul>
+        </section>
+        <section id="collection" aria-labelledby="s-collection">
+          <h2 id="s-collection">Data We Collect</h2>
+          <p>We only collect data necessary to respond to your technical requests and deliver software services:</p>
+          <ul>
+            <li><strong>Contact Information:</strong> Name, work email address, telephone/WhatsApp number, and organization name.</li>
+            <li><strong>Project Specifications:</strong> Technical briefs, infrastructure requirements, and budget ranges submitted via our proposal forms.</li>
+            <li><strong>Technical Metadata:</strong> IP address, browser type, and anonymous access timestamps for server security logging.</li>
+          </ul>
+        </section>
+        <section id="rights" aria-labelledby="s-rights">
+          <h2 id="s-rights">Your NDPR Rights</h2>
+          <p>Under Nigerian data protection law, you possess enforceable rights over your personal data:</p>
+          <dl class="rights">
+            <div><dt>Right to Access</dt><dd>Request verification and copies of any personal data we hold.</dd></div>
+            <div><dt>Right to Rectification</dt><dd>Request correction of inaccurate or incomplete records.</dd></div>
+            <div><dt>Right to Erasure</dt><dd>Request deletion of your data when no longer legally required.</dd></div>
+            <div><dt>Right to Portability</dt><dd>Receive your information in a structured, machine-readable format.</dd></div>
+          </dl>
+          <p>To exercise any of these rights, transmit a written notice to <strong>info@orchidbyte.com.ng</strong> with the subject line <em>"Data Rights Request"</em>. Responses are provided within 30 days without fee.</p>
+        </section>
+        <section id="contact-privacy" aria-labelledby="s-contact-privacy">
+          <h2 id="s-contact-privacy">Privacy Office Contact</h2>
+          <p>For inquiries regarding data protection compliance, reach our designated privacy officers:</p>
+          <ul>
+            <li><strong>Email:</strong> <a href="mailto:info@orchidbyte.com.ng">info@orchidbyte.com.ng</a></li>
+            <li><strong>Phone:</strong> <a href="tel:+2348156661246">+234 815 666 1246</a></li>
+            <li><strong>Corporate Registration:</strong> CAC BN: 9343571</li>
+            <li><strong>Supervisory Authority:</strong> National Information Technology Development Agency (NITDA) at nitda.gov.ng</li>
+          </ul>
+        </section>
+    </article>
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-mark">
+      <svg viewBox="0 0 48 48" aria-hidden="true" focusable="false"><use href="#logo"/></svg>
+      <span class="footer-word">OrchidByte</span>
+    </div>
+    <p class="footer-sub mono">Solutions &amp; General Services / Technology · Innovation · Solutions</p>
+    <div class="footer-grid">
+      <div class="footer-col">
+        <h2 class="q">Company</h2>
+        <p>Registered with the Corporate Affairs Commission (CAC), Federal Republic of Nigeria.</p>
+        <span class="footer-cac mono">CAC BN 9343571</span>
+      </div>
+      <div class="footer-col">
+        <h2 class="q">Pages</h2>
+        <ul>
+          <li><a href="projects.html">Work</a></li>
+          <li><a href="index.html#services">Services</a></li>
+          <li><a href="index.html#process">How it works</a></li>
+          <li><a href="index.html#faq">Questions</a></li>
+          <li><a href="index.html#request">Send a request</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h2 class="q">Live apps</h2>
+        <ul>
+          <li><a href="https://schoolsync.orchidbyte.com.ng" target="_blank" rel="noopener">SchoolSync</a></li>
+          <li><a href="https://fimrash-logistics.vercel.app" target="_blank" rel="noopener">Fimrash Logistics</a></li>
+          <li><a href="https://donset.com.ng" target="_blank" rel="noopener">DonSet</a></li>
+          <li><a href="https://docease-zeta.vercel.app" target="_blank" rel="noopener">DocEase</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h2 class="q">Contact</h2>
+        <ul>
+          <li><a href="https://wa.me/2348156661246" target="_blank" rel="noopener">WhatsApp</a></li>
+          <li><a href="mailto:info@orchidbyte.com.ng">Email</a></li>
+          <li><a href="tel:+2348156661246">+234 815 666 1246</a></li>
+          <li><span>Kano State, Nigeria</span></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-base">
+      <p>© 2025–<span data-year>2026</span> OrchidByte Solutions &amp; General Services (BN: 9343571). All rights reserved.</p>
+      <p><a href="privacy-policy.html">Privacy policy</a> &nbsp;/&nbsp; <a href="terms.html">Terms of service</a></p>
     </div>
   </div>
 </footer>
 
-<script src="assets/js/main.js"></script>
+<div class="mobile-bar" data-float>
+  <a class="btn btn-ghost" href="https://wa.me/2348156661246?text=Hello%20OrchidByte%2C%20I%20would%20like%20to%20discuss%20a%20project." target="_blank" rel="noopener">WhatsApp <svg class="i" aria-hidden="true" focusable="false"><use href="#i-wa"/></svg></a>
+  <a class="btn btn-primary" href="index.html#request">Send request <svg class="i" aria-hidden="true" focusable="false"><use href="#i-arrow"/></svg></a>
+</div>
+<a class="btn btn-ink btn-sm wa-float" data-float href="https://wa.me/2348156661246?text=Hello%20OrchidByte%2C%20I%20would%20like%20to%20discuss%20a%20project." target="_blank" rel="noopener">WhatsApp <svg class="i" aria-hidden="true" focusable="false"><use href="#i-wa"/></svg></a>
+
+<script src="assets/js/main.js" defer></script>
 </body>
 </html>
