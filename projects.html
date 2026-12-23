@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0" />
   <title>Engineering Portfolio &amp; Projects — OrchidByte Solutions</title>
-  <meta name="description" content="Explore OrchidByte Solutions' flagship software projects: SchoolSync, CyberShield NG, GovTrack Portal, NetWatch, and HelpDesk Pro engineered for Nigerian institutions." />
+  <meta name="description" content="Explore OrchidByte Solutions' flagship software projects: SchoolSync, Fimrash Logistics, and DonSet engineered for Nigerian institutions." />
   
   <!-- Favicons & App Icons -->
   <link rel="icon" type="image/svg+xml" href="assets/brand/favicon.svg" />
@@ -142,7 +142,8 @@
     <div class="filter-tabs reveal">
       <button class="filter-tab active" data-filter="all">All Systems</button>
       <button class="filter-tab" data-filter="edtech">Education (Live)</button>
-      <button class="filter-tab" data-filter="logistics">Logistics &amp; Dispatch (MVP)</button>
+      <button class="filter-tab" data-filter="logistics">Logistics &amp; Dispatch (Live)</button>
+      <button class="filter-tab" data-filter="fintech">Fintech &amp; VTU (Live)</button>
       <button class="filter-tab" data-filter="custom">Custom Systems</button>
     </div>
 
@@ -282,25 +283,35 @@
         <div class="project-body">
           <div class="flex items-center gap-2" style="margin-bottom:0.75rem;">
             <span class="badge">Logistics · Kano Metropolis</span>
-            <span class="badge" style="background:rgba(245, 158, 11, 0.15);border-color:#f59e0b;color:#f59e0b;">Active MVP Development</span>
+            <span class="badge-cac" style="font-size:0.68rem;padding:0.2rem 0.6rem;">Live Production</span>
           </div>
           <h2 class="project-title">Fimrash Logistics Services Platform</h2>
           <p style="font-size:0.9rem;line-height:1.75;margin-bottom:1rem;">
-            An intra-state courier dispatch, landmark navigation, and Cash-on-Delivery (COD) reconciliation engine engineered specifically for Kano metropolitan commerce. Eliminates rider miscommunication, stops delivery disputes with a recipient 4-digit OTP handover check, and automates evening vendor remittances.
+            A same-day motorcycle courier platform for Kano metropolis. Customers pick two landmarks, see a flat fare and book in a minute; riders and station staff get dedicated mobile screens. A server-generated 4-digit handover code that only the recipient holds stops delivery disputes, and a per-delivery cash ledger reconciles every naira of Cash-on-Delivery before vendor payouts.
           </p>
 
-          <!-- Founder & Pilot Context Notice -->
-          <div class="highlight-box" style="margin:1rem 0;padding:0.85rem 1rem;font-size:0.82rem;line-height:1.6;">
-            <strong>Co-Founded Operational Deployment:</strong> Designed and being tested directly for <strong>Fimrash Logistics Services</strong> in Kano. Solves landmark-based routing across Kantin Kwari, Singer, Farm Centre, Zoo Road, and residential GRAs.
+          <!-- Live Deployment Container -->
+          <div style="margin:1.25rem 0;padding:1rem 1.15rem;background:var(--bg-card);border:1px solid var(--border-subtle);border-radius:var(--radius-sm);">
+            <div style="display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:0.75rem;margin-bottom:0.6rem;">
+              <span style="font-size:0.82rem;font-weight:700;color:var(--brand-cyan);display:flex;align-items:center;gap:0.45rem;">
+                <span class="status-dot"></span> Verified Live Deployment
+              </span>
+              <a href="https://fimrash-logistics.vercel.app" target="_blank" rel="noopener noreferrer" class="btn-primary" style="padding:0.45rem 1rem;font-size:0.78rem;">
+                Launch Live App ↗
+              </a>
+            </div>
+            <div style="font-size:0.8rem;line-height:1.6;color:var(--text-secondary);">
+              Built for and operated by <strong>Fimrash Logistics Services</strong>, Kano. Covers Kantin Kwari, Singer, Farm Centre, Zoo Road, Sabon Gari and the residential GRAs, with shareable <span style="font-family:'JetBrains Mono',monospace;">/track/FMR-KN-…</span> links for WhatsApp and SMS.
+            </div>
           </div>
 
           <div class="project-stack">
-            <span class="stack-pill">PWA Mobile Client</span>
-            <span class="stack-pill">Node.js API</span>
-            <span class="stack-pill">SQLite / PostgreSQL</span>
+            <span class="stack-pill">React 19 + Vite</span>
+            <span class="stack-pill">PHP 8.1 REST API</span>
+            <span class="stack-pill">MySQL (InnoDB)</span>
             <span class="stack-pill">Termii SMS &amp; WhatsApp</span>
             <span class="stack-pill">Landmark Routing Engine</span>
-            <span class="stack-pill">Moniepoint API</span>
+            <span class="stack-pill">Vercel + cPanel</span>
           </div>
           <div class="project-metrics">
             <div>
@@ -313,13 +324,97 @@
             </div>
             <div>
               <div class="metric-val">Same-Day</div>
-              <div class="metric-lbl">COD Remittance</div>
+              <div class="metric-lbl">Delivery &amp; COD</div>
             </div>
           </div>
         </div>
       </div>
 
-      <!-- PROJECT 3: Custom Enterprise Systems & Advisory -->
+      <!-- PROJECT 3: DonSet VTU & Bills Payment Platform -->
+      <div class="project-card reveal" data-category="fintech">
+        <div class="project-visual">
+          <svg viewBox="0 0 300 180" fill="none" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:270px;height:auto;">
+            <!-- Phone frame -->
+            <rect x="95" y="12" width="110" height="156" rx="14" fill="#071220" stroke="#1e3a5f" stroke-width="1.2"/>
+            <rect x="130" y="18" width="40" height="5" rx="2.5" fill="#132744"/>
+            <!-- Wallet balance card -->
+            <rect x="105" y="30" width="90" height="38" rx="6" fill="#0d1f36" stroke="#38bdf8" stroke-width="0.8"/>
+            <text x="113" y="44" font-family="'JetBrains Mono'" font-size="6" fill="#94a3b8">WALLET BALANCE</text>
+            <text x="113" y="60" font-family="'Plus Jakarta Sans'" font-size="12" font-weight="800" fill="#f8fafc">₦12,450</text>
+            <!-- Service tiles -->
+            <rect x="105" y="76" width="27" height="24" rx="4" fill="#112542" stroke="#2563eb" stroke-width="0.6"/>
+            <text x="118.5" y="91" text-anchor="middle" font-family="'JetBrains Mono'" font-size="5.5" font-weight="700" fill="#38bdf8">DATA</text>
+            <rect x="136.5" y="76" width="27" height="24" rx="4" fill="#112542" stroke="#2563eb" stroke-width="0.6"/>
+            <text x="150" y="91" text-anchor="middle" font-family="'JetBrains Mono'" font-size="5.5" font-weight="700" fill="#38bdf8">AIRTIME</text>
+            <rect x="168" y="76" width="27" height="24" rx="4" fill="#112542" stroke="#2563eb" stroke-width="0.6"/>
+            <text x="181.5" y="91" text-anchor="middle" font-family="'JetBrains Mono'" font-size="5.5" font-weight="700" fill="#38bdf8">TV</text>
+            <rect x="105" y="104" width="27" height="24" rx="4" fill="#112542" stroke="#2563eb" stroke-width="0.6"/>
+            <text x="118.5" y="119" text-anchor="middle" font-family="'JetBrains Mono'" font-size="5.5" font-weight="700" fill="#38bdf8">POWER</text>
+            <rect x="136.5" y="104" width="27" height="24" rx="4" fill="#112542" stroke="#2563eb" stroke-width="0.6"/>
+            <text x="150" y="119" text-anchor="middle" font-family="'JetBrains Mono'" font-size="5.5" font-weight="700" fill="#38bdf8">EXAM</text>
+            <rect x="168" y="104" width="27" height="24" rx="4" fill="#112542" stroke="#2563eb" stroke-width="0.6"/>
+            <text x="181.5" y="119" text-anchor="middle" font-family="'JetBrains Mono'" font-size="5.5" font-weight="700" fill="#38bdf8">NIN</text>
+            <!-- Confirmation toast -->
+            <rect x="105" y="136" width="90" height="22" rx="5" fill="rgba(16, 185, 129, 0.15)" stroke="#10b981" stroke-width="0.8"/>
+            <circle cx="115" cy="147" r="3" fill="#10b981"/>
+            <text x="122" y="149.5" font-family="'JetBrains Mono'" font-size="6" font-weight="700" fill="#10b981">1GB DATA · DELIVERED</text>
+            <!-- Side callouts -->
+            <rect x="12" y="52" width="72" height="30" rx="5" fill="#0d1f36" stroke="#1d4ed8" stroke-width="0.8"/>
+            <text x="48" y="65" text-anchor="middle" font-family="'JetBrains Mono'" font-size="6" fill="#94a3b8">FUND BY</text>
+            <text x="48" y="75" text-anchor="middle" font-family="'JetBrains Mono'" font-size="6.5" font-weight="700" fill="#38bdf8">BANK TRANSFER</text>
+            <rect x="216" y="98" width="72" height="30" rx="5" fill="#0d1f36" stroke="#10b981" stroke-width="0.8"/>
+            <text x="252" y="111" text-anchor="middle" font-family="'JetBrains Mono'" font-size="6" fill="#94a3b8">FAILED?</text>
+            <text x="252" y="121" text-anchor="middle" font-family="'JetBrains Mono'" font-size="6.5" font-weight="700" fill="#10b981">AUTO-REFUND</text>
+          </svg>
+        </div>
+        <div class="project-body">
+          <div class="flex items-center gap-2" style="margin-bottom:0.75rem;">
+            <span class="badge">Fintech · VTU &amp; Bills Payment</span>
+            <span class="badge-cac" style="font-size:0.68rem;padding:0.2rem 0.6rem;">Live Production</span>
+          </div>
+          <h2 class="project-title">DonSet — Top Up &amp; Pay Bills</h2>
+          <p style="font-size:0.9rem;line-height:1.75;margin-bottom:1rem;">
+            A wallet-based VTU and bills-payment platform: airtime, data, cable TV, electricity tokens and exam PINs from one balance. Customers fund once by bank transfer, and every purchase is either confirmed or automatically refunded. Admins sign in through the same login and get a role-gated Admin Console on the same domain, with no separate back-office app to secure.
+          </p>
+
+          <!-- Live Deployment Container -->
+          <div style="margin:1.25rem 0;padding:1rem 1.15rem;background:var(--bg-card);border:1px solid var(--border-subtle);border-radius:var(--radius-sm);">
+            <div style="display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:0.75rem;">
+              <span style="font-size:0.82rem;font-weight:700;color:var(--brand-cyan);display:flex;align-items:center;gap:0.45rem;">
+                <span class="status-dot"></span> Verified Live Deployment
+              </span>
+              <a href="https://donset.com.ng" target="_blank" rel="noopener noreferrer" class="btn-primary" style="padding:0.45rem 1rem;font-size:0.78rem;">
+                Launch Live App ↗
+              </a>
+            </div>
+          </div>
+
+          <div class="project-stack">
+            <span class="stack-pill">React 18 + TypeScript</span>
+            <span class="stack-pill">Vite + Tailwind</span>
+            <span class="stack-pill">PHP 8.1 API (JWT)</span>
+            <span class="stack-pill">MySQL</span>
+            <span class="stack-pill">VTU Provider APIs</span>
+            <span class="stack-pill">Role-Gated Admin</span>
+          </div>
+          <div class="project-metrics">
+            <div>
+              <div class="metric-val">5+</div>
+              <div class="metric-lbl">Bill Categories</div>
+            </div>
+            <div>
+              <div class="metric-val">1 Wallet</div>
+              <div class="metric-lbl">Bank-Transfer Funded</div>
+            </div>
+            <div>
+              <div class="metric-val">Auto</div>
+              <div class="metric-lbl">Failed-Txn Refunds</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- PROJECT 4: Custom Enterprise Systems & Advisory -->
       <div class="project-card reveal reveal-delay-1" data-category="custom">
         <div class="project-visual">
           <svg viewBox="0 0 300 180" fill="none" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:270px;height:auto;">

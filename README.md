@@ -12,7 +12,7 @@
 ## 1. Overview
 OrchidByte Solutions & General Services is an indigenous Nigerian technology firm specializing in enterprise web architecture, mobile application engineering, cybersecurity audits & NDPR compliance, cloud infrastructure (DevOps), and continuous systems diagnostics.
 
-This repository powers the official corporate web presence, showcasing production systems including **SchoolSync**, **CyberShield NG**, **GovTrack Portal**, **NetWatch IT Ops**, and **HelpDesk Pro**.
+This repository powers the official corporate web presence, showcasing live production systems including **SchoolSync** (school management), **Fimrash Logistics** (same-day Kano courier & COD) and **DonSet** (VTU & bills payment).
 
 ---
 

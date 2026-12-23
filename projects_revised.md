@@ -1,6 +1,6 @@
 # OrchidByte Solutions — Revised Project Strategy & Product Blueprints
 
-> **Document Purpose**: Strategic roadmap, market viability analysis, and detailed product specifications for software projects engineered specifically for the Nigerian market, with immediate operational focus on **SchoolSync** (Live Production) and **Fimrash Logistics Services** (Intra-State Kano Metropolis MVP).
+> **Document Purpose**: Strategic roadmap, market viability analysis, and detailed product specifications for software projects engineered specifically for the Nigerian market, with three systems now in live production: **SchoolSync** (school management), **Fimrash Logistics Services** (same-day Kano courier & COD) and **DonSet** (VTU & bills payment).
 
 ---
 
@@ -97,9 +97,9 @@ flowchart TD
 
 ---
 
-## 4. Four Complementary Nigerian Market Solutions
+## 4. Five Complementary Nigerian Market Solutions
 
-Beyond SchoolSync and Fimrash Logistics, the following 4 solutions represent high-utility, simple-to-build projects tailored to Nigerian commercial trends:
+Beyond SchoolSync and Fimrash Logistics, the following 5 solutions represent high-utility, simple-to-build projects tailored to Nigerian commercial trends:
 
 ### 4.1 Project 3: EstatePass NG — Gated Community Access & Dues Portal
 * **Market Reality**: Gated residential communities and GRA neighborhoods (Abuja, Lagos, Kano) rely on physical paper logbooks at security gates. Gate guards argue with visitors, and residents default on monthly security and sanitation dues.
@@ -133,6 +133,16 @@ Beyond SchoolSync and Fimrash Logistics, the following 4 solutions represent hig
   * Multi-stage loan application and committee approval workflow.
 * **Target Buyers**: Institutional staff cooperatives, market trade unions, mutual aid societies.
 
+### 4.5 Project 7: DocEase — Private Browser-Based Document Toolkit
+* **Live Deployment**: [https://docease-zeta.vercel.app](https://docease-zeta.vercel.app)
+* **Market Reality**: Generic PDF tooling (merge/split/convert) is a saturated global commodity dominated by iLovePDF, Smallpdf, and Adobe's free tools — unwinnable on generic SEO. However, Nigerians face a constant, specific document-preparation problem: JAMB, NYSC, WAEC, CAC, embassy, scholarship, and job portals enforce strict file-size and dimension rules (passport photographs under set KB limits, PDFs under 200KB), and applicants routinely pay cybercafes to fix rejected uploads.
+* **The Repositioning**:
+  * Pivot from "generic PDF tools" to **"Nigeria's document-prep utility"**: one-click presets per portal (*"Compress to JAMB spec"*, *"Passport photo 450x450"*, *"Merge credentials for NYSC"*).
+  * All processing stays client-side in the browser — zero server cost, privacy by default, functional on low-end phones and weak networks.
+  * Monetization: portal-specific Nigerian SEO traffic + light ads, with small one-off Paystack micropayments (N100–N300) for batch/premium operations.
+* **Strategic Role**: Top-of-funnel traffic and brand asset for OrchidByte — an audience engine feeding the flagship products, **not** a standalone revenue engine.
+* **Target Users**: Students and applicants, cybercafe operators, HR/admissions desks.
+
 ---
 
 ## 5. Website Portfolio Realignment Plan
@@ -150,11 +160,13 @@ To maintain absolute credibility, the OrchidByte Solutions public portfolio is r
 │                          │                       │ solutions.com.ng    │
 │                          │                       │ [Demo Credentials]  │
 ├──────────────────────────┼───────────────────────┼─────────────────────┤
-│ 2. Fimrash Logistics     │ PILOT MVP             │ Private Beta        │
-│    Services Platform     │ (Active Kano Metro    │ (Kano Metropolitan  │
-│                          │ Rollout)              │ Deployment)         │
+│ 2. Fimrash Logistics     │ LIVE PRODUCTION       │ fimrash-logistics.  │
+│    Services Platform     │ (Kano Metro Courier)  │ vercel.app          │
 ├──────────────────────────┼───────────────────────┼─────────────────────┤
-│ 3. Custom Systems &      │ CLIENT CONTRACTS      │ Request Discovery   │
+│ 3. DonSet VTU & Bills    │ LIVE PRODUCTION       │ donset.com.ng       │
+│    Payment               │ (Wallet-Based VTU)    │                     │
+├──────────────────────────┼───────────────────────┼─────────────────────┤
+│ 4. Custom Systems &      │ CLIENT CONTRACTS      │ Request Discovery   │
 │    Architecture On-Demand│ (Architecture & QA)   │ Discovery Session   │
 └──────────────────────────┴───────────────────────┴─────────────────────┘
 ```
@@ -162,6 +174,8 @@ To maintain absolute credibility, the OrchidByte Solutions public portfolio is r
 * **Action Completed**: Removed all abstract, unverified template projects (*GovTrack*, *NetWatch*, *CyberShield NG*, *HelpDesk Pro*) from public facing portfolio pages.
 * **Action Completed**: Integrated verified live production link and demo credentials for SchoolSync.
 * **Action Completed**: Featured Fimrash Logistics Services as the active flagship pilot project.
+* **Action Completed (Dec 2026)**: Fimrash Logistics promoted from pilot MVP to live production with public link.
+* **Action Completed (Dec 2026)**: Added DonSet (VTU & bills payment, built on the AwoofPay codebase) as a live production project.
 
 ---
 *Authored by Antigravity Engineering for OrchidByte Solutions & General Services (CAC BN: 9343571).*
