@@ -46,7 +46,7 @@ The memorable moment: in the hero, the live app screens hang from a rail with an
 projects.html tells the same story in depth:
 
 - a filter bar by problem: schools, delivery, payments, documents, custom;
-- each app's features, stack and live link;
+- each app's features and live link (no technology stack is shown);
 - a custom slot that leads to the request form on the home page.
 
 ## Unresolved
